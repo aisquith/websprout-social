@@ -666,5 +666,35 @@
     "status": "scheduled",
     "bufferPostId": "6b0a7e61db8a1c14ef10db95",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-11-29.jpg"
+  },
+  {
+    "date": "2026-11-30",
+    "libraryId": "l08",
+    "type": "Electrician",
+    "category": "trades",
+    "name": "Brightwire Electric",
+    "city": "Columbus",
+    "headline": "Electrician website: under 10 seconds.",
+    "headlineStyle": "number",
+    "angle": "speed",
+    "format": "devices",
+    "palette": "forest",
+    "wildcard": false,
+    "captionHook": "How long would it take you to get a real website online? Most owners guess weeks.",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#electrician",
+      "#tradesbusiness",
+      "#columbus",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b0bcf0864285fb3376ed32d",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l08.jpg"
   }
 ]
