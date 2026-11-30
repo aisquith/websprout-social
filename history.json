@@ -735,5 +735,35 @@
     "status": "scheduled",
     "bufferPostId": "6b0bcf0864285fb3376ed32d",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l08.jpg"
+  },
+  {
+    "date": "2026-12-01",
+    "libraryId": "l02",
+    "type": "Hair salon",
+    "category": "beauty",
+    "name": "Golden Hour Hair Studio",
+    "city": "Phoenix",
+    "headline": "No designer. No templates. Just your salon.",
+    "headlineStyle": "statement",
+    "angle": "no-designer",
+    "format": "phone",
+    "palette": "coral",
+    "wildcard": false,
+    "captionHook": "You don't need a designer to look professional online.",
+    "hookStyle": "statement",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#hairsalon",
+      "#salonowner",
+      "#phoenix",
+      "#localbusiness",
+      "#freewebsite",
+      "#beautybusiness"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b0d20b6f861a56d87674f54",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l02.jpg"
   }
 ]
