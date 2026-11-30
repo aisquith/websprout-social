@@ -34,8 +34,8 @@
       "saves": 0,
       "follows": 2,
       "reach": 207,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.843Z",
-      "ageHours": 272.0
+      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
+      "ageHours": 284.1
     },
     "sentAt": "2026-11-18T17:04:30.338Z",
     "metrics48h": {
@@ -102,8 +102,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 8,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.829Z",
-      "ageHours": 248.0
+      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
+      "ageHours": 260.1
     },
     "sentAt": "2026-11-19T17:04:48.176Z",
     "hookStyle": "question",
@@ -165,8 +165,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 8,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.820Z",
-      "ageHours": 221.9
+      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
+      "ageHours": 234.0
     },
     "sentAt": "2026-11-20T19:11:16.411Z",
     "metrics48h": {
@@ -233,8 +233,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 9,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.817Z",
-      "ageHours": 200.1
+      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
+      "ageHours": 212.1
     },
     "sentAt": "2026-11-21T17:03:02.697Z",
     "metrics48h": {
@@ -303,8 +303,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 11,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.846Z",
-      "ageHours": 176.1
+      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
+      "ageHours": 188.1
     },
     "sentAt": "2026-11-22T17:02:42.331Z",
     "metrics48h": {
@@ -372,8 +372,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 141,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.813Z",
-      "ageHours": 152.0
+      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
+      "ageHours": 164.0
     },
     "sentAt": "2026-11-23T17:07:15.385Z",
     "metrics48h": {
@@ -429,8 +429,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 9,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.811Z",
-      "ageHours": 128.0
+      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
+      "ageHours": 140.0
     },
     "sentAt": "2026-11-24T17:08:58.076Z",
     "metrics48h": {
@@ -486,8 +486,8 @@
       "saves": 0,
       "follows": 2,
       "reach": 170,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.836Z",
-      "ageHours": 104.0
+      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
+      "ageHours": 116.1
     },
     "sentAt": "2026-11-25T17:06:31.692Z",
     "metrics48h": {
@@ -543,8 +543,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.831Z",
-      "ageHours": 80.0
+      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
+      "ageHours": 92.1
     },
     "sentAt": "2026-11-26T17:05:24.470Z",
     "metrics48h": {
@@ -600,8 +600,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 4,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.814Z",
-      "ageHours": 56.0
+      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
+      "ageHours": 68.0
     },
     "sentAt": "2026-11-27T17:06:50.195Z",
     "metrics48h": {
@@ -657,8 +657,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 3,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.840Z",
-      "ageHours": 32.0
+      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
+      "ageHours": 44.1
     },
     "sentAt": "2026-11-28T17:04:08.527Z"
   },
@@ -693,16 +693,16 @@
     "bufferPostId": "6b0a7e61db8a1c14ef10db95",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-11-29.jpg",
     "metrics": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
-      "engagementRate": 0,
-      "views": 0,
+      "engagementRate": 33.33,
+      "views": 5,
       "shares": 0,
       "saves": 0,
       "follows": 0,
-      "reach": 0,
-      "metricsUpdatedAt": "2026-11-29T19:20:51.825Z",
-      "ageHours": 8.1
+      "reach": 3,
+      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
+      "ageHours": 20.1
     },
     "sentAt": "2026-11-29T17:03:23.675Z"
   },

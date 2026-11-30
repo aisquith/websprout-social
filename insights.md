@@ -1,12 +1,12 @@
 # Websprout Instagram insights
 
-Updated: 2026-11-29 (Chicago)
+Updated: 2026-11-30 (Chicago)
 
 - Now 10 posts are measured, so every pattern here is still tentative.
 - Follows and saves are the signals that matter most; mobile-angle posts (phone and devices layouts, relatable hooks) have earned the follows so far.
 - Reach is very uneven, so scores on low-reach posts are noisy.
 - The A-or-B wildcard asks for comments; its result will show whether questions drive replies.
-- 2026-11-30 (electrician, devices, forest) is already covered in Buffer; no new post needed this run.
+- 2026-11-30 and 2026-12-01 are both already covered in Buffer; no new post needed this run.
 
 <!-- auto:start (written by analytics.py; do not edit by hand) -->
 ## Numbers (2026-11-30)
