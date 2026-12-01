@@ -28,14 +28,14 @@
     "metrics": {
       "reactions": 3,
       "comments": 1,
-      "engagementRate": 2.42,
-      "views": 365,
+      "engagementRate": 2.4,
+      "views": 367,
       "shares": 1,
       "saves": 0,
       "follows": 2,
-      "reach": 207,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
-      "ageHours": 284.1
+      "reach": 208,
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 302.0
     },
     "sentAt": "2026-11-18T17:04:30.338Z",
     "metrics48h": {
@@ -50,7 +50,7 @@
       "metricsUpdatedAt": "2026-11-20T19:09:24.754Z",
       "ageHours": 50.4
     },
-    "score": 8.76,
+    "score": 8.71,
     "wildcard": false,
     "weekday": "Wed",
     "hookStyle": "relatable",
@@ -102,8 +102,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 8,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
-      "ageHours": 260.1
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 278.0
     },
     "sentAt": "2026-11-19T17:04:48.176Z",
     "hookStyle": "question",
@@ -119,7 +119,7 @@
       "metricsUpdatedAt": "2026-11-21T19:10:14.1Z",
       "ageHours": 56.0
     },
-    "score": 10.09,
+    "score": 10.04,
     "weekday": "Thu",
     "metrics7d": {
       "reactions": 2,
@@ -165,8 +165,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 8,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
-      "ageHours": 234.0
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 251.9
     },
     "sentAt": "2026-11-20T19:11:16.411Z",
     "metrics48h": {
@@ -180,7 +180,7 @@
       "metricsUpdatedAt": "2026-11-22T19:10:45.4Z",
       "ageHours": 53.9
     },
-    "score": 9.17,
+    "score": 9.11,
     "weekday": "Fri",
     "metrics7d": {
       "reactions": 1,
@@ -233,8 +233,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 9,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
-      "ageHours": 212.1
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 230.1
     },
     "sentAt": "2026-11-21T17:03:02.697Z",
     "metrics48h": {
@@ -249,7 +249,7 @@
       "metricsUpdatedAt": "2026-11-23T19:11:03.794Z",
       "ageHours": 56.1
     },
-    "score": 9.08,
+    "score": 9.03,
     "weekday": "Sat",
     "metrics7d": {
       "reactions": 1,
@@ -303,8 +303,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 11,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
-      "ageHours": 188.1
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 206.1
     },
     "sentAt": "2026-11-22T17:02:42.331Z",
     "metrics48h": {
@@ -319,7 +319,7 @@
       "metricsUpdatedAt": "2026-11-24T19:14:22.216Z",
       "ageHours": 56.1
     },
-    "score": 8.92,
+    "score": 8.86,
     "weekday": "Sun",
     "metrics7d": {
       "reactions": 1,
@@ -372,8 +372,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 141,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
-      "ageHours": 164.0
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 182.0
     },
     "sentAt": "2026-11-23T17:07:15.385Z",
     "metrics48h": {
@@ -388,8 +388,20 @@
       "metricsUpdatedAt": "2026-11-25T19:14:32.445Z",
       "ageHours": 56.0
     },
-    "score": 6.6,
-    "weekday": "Mon"
+    "score": 6.57,
+    "weekday": "Mon",
+    "metrics7d": {
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 3.55,
+      "views": 240,
+      "shares": 1,
+      "saves": 0,
+      "follows": 0,
+      "reach": 141,
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 182.0
+    }
   },
   {
     "date": "2026-11-24",
@@ -429,8 +441,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 9,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.574Z",
-      "ageHours": 140.0
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 158.0
     },
     "sentAt": "2026-11-24T17:08:58.076Z",
     "metrics48h": {
@@ -445,7 +457,7 @@
       "metricsUpdatedAt": "2026-11-26T19:15:41.491Z",
       "ageHours": 59.0
     },
-    "score": 9.08,
+    "score": 9.03,
     "weekday": "Tue"
   },
   {
@@ -486,8 +498,8 @@
       "saves": 0,
       "follows": 2,
       "reach": 170,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
-      "ageHours": 116.1
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 134.0
     },
     "sentAt": "2026-11-25T17:06:31.692Z",
     "metrics48h": {
@@ -502,7 +514,7 @@
       "metricsUpdatedAt": "2026-11-27T19:18:03.808Z",
       "ageHours": 56.0
     },
-    "score": 9.96,
+    "score": 9.94,
     "weekday": "Wed"
   },
   {
@@ -543,8 +555,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
-      "ageHours": 92.1
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 110.0
     },
     "sentAt": "2026-11-26T17:05:24.470Z",
     "metrics48h": {
@@ -559,7 +571,7 @@
       "metricsUpdatedAt": "2026-11-28T19:20:34.530Z",
       "ageHours": 56.0
     },
-    "score": 10.28,
+    "score": 10.23,
     "weekday": "Thu"
   },
   {
@@ -600,8 +612,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 4,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
-      "ageHours": 68.0
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 86.0
     },
     "sentAt": "2026-11-27T17:06:50.195Z",
     "metrics48h": {
@@ -616,7 +628,7 @@
       "metricsUpdatedAt": "2026-11-29T19:20:51.814Z",
       "ageHours": 56.0
     },
-    "score": 8.56,
+    "score": 8.5,
     "weekday": "Fri"
   },
   {
@@ -657,10 +669,24 @@
       "saves": 0,
       "follows": 0,
       "reach": 3,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
-      "ageHours": 44.1
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 62.1
     },
-    "sentAt": "2026-11-28T17:04:08.527Z"
+    "sentAt": "2026-11-28T17:04:08.527Z",
+    "metrics48h": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 11,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 3,
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 62.1
+    },
+    "score": 8.58,
+    "weekday": "Sat"
   },
   {
     "date": "2026-11-29",
@@ -695,14 +721,14 @@
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 33.33,
-      "views": 5,
+      "engagementRate": 25,
+      "views": 6,
       "shares": 0,
       "saves": 0,
       "follows": 0,
-      "reach": 3,
-      "metricsUpdatedAt": "2026-11-30T06:21:51.573Z",
-      "ageHours": 20.1
+      "reach": 4,
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 38.1
     },
     "sentAt": "2026-11-29T17:03:23.675Z"
   },
@@ -732,9 +758,22 @@
       "#smallbusinessowner"
     ],
     "mode": "default",
-    "status": "scheduled",
+    "status": "sent",
     "bufferPostId": "6b0bcf0864285fb3376ed32d",
-    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l08.jpg"
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l08.jpg",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 3,
+      "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
+      "ageHours": 14.0
+    },
+    "sentAt": "2026-11-30T17:07:53.934Z"
   },
   {
     "date": "2026-12-01",
@@ -765,5 +804,26 @@
     "status": "scheduled",
     "bufferPostId": "6b0d20b6f861a56d87674f54",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l02.jpg"
+  },
+  {
+    "date": "2026-12-02",
+    "libraryId": "l14",
+    "type": "Personal trainer",
+    "category": "fitness",
+    "name": "Ironside Training",
+    "city": "Minneapolis",
+    "headline": "3 things clients check before booking a trainer",
+    "headlineStyle": "tip list",
+    "angle": "leads",
+    "format": "text",
+    "palette": "navy",
+    "wildcard": false,
+    "captionHook": "Thinking about booking a personal trainer? Most people check the same three things first.",
+    "hookStyle": "question",
+    "hashtags": "#smallbusiness #websitedesign #personaltrainer #fitnessbusiness #minneapolis #localbusiness #freewebsite #gymowner",
+    "mode": "explore",
+    "status": "scheduled",
+    "bufferPostId": "6b0e722b48bc0a8b6eec4970",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l14.jpg"
   }
 ]
