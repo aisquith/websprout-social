@@ -864,5 +864,35 @@
     "status": "scheduled",
     "bufferPostId": "6b0e722b48bc0a8b6eec4970",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l14.jpg"
+  },
+  {
+    "date": "2026-12-03",
+    "libraryId": "l04",
+    "type": "Landscaper",
+    "category": "trades",
+    "name": "Greenline Landscaping",
+    "city": "Charlotte",
+    "headline": "Your landscaping website. Free to publish.",
+    "headlineStyle": "statement",
+    "angle": "free",
+    "format": "devices",
+    "palette": "cream",
+    "wildcard": false,
+    "captionHook": "What if your landscaping business had a real website by lunchtime, and it cost nothing to publish?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#landscaping",
+      "#landscaper",
+      "#charlotte",
+      "#localbusiness",
+      "#freewebsite",
+      "#tradesbusiness"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b0fc3aec25c1952e83af912",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l04.jpg"
   }
 ]
