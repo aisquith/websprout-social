@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T07:07+00:00",
-  "measuredPosts": 11,
+  "updated": "2026-12-02T01:09+00:00",
+  "measuredPosts": 12,
   "tentative": false,
   "accountAverage": {
-    "score": 8.84,
-    "reach": 52
+    "score": 8.95,
+    "reach": 48
   },
   "posts": [
     {
@@ -16,7 +16,7 @@
       "concept": null,
       "headline": "Food truck website. Free to publish.",
       "captionHook": "One website. Zero dollars to publish. Sound too good for a food truck?",
-      "score": 10.23,
+      "score": 10.33,
       "reach": 6,
       "reactions": 2,
       "comments": 0,
@@ -34,7 +34,7 @@
       "concept": null,
       "headline": "A free website for your landscaping business.",
       "captionHook": "Want a website without paying for one first? You can publish free.",
-      "score": 10.04,
+      "score": 10.14,
       "reach": 8,
       "reactions": 2,
       "comments": 0,
@@ -52,7 +52,7 @@
       "concept": null,
       "headline": "Built for the phone in their pocket.",
       "captionHook": "Think about the last time you looked up a business. Phone in hand, right?",
-      "score": 9.94,
+      "score": 9.98,
       "reach": 170,
       "reactions": 5,
       "comments": 0,
@@ -60,6 +60,24 @@
       "shares": 1,
       "follows": 2,
       "views": 303
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Dog groomer",
+      "format": "custom",
+      "palette": "sun",
+      "angle": "engagement",
+      "concept": "a-or-b",
+      "headline": "Which homepage would you click?",
+      "captionHook": "Be honest: which homepage would you click, A or B?",
+      "score": 9.57,
+      "reach": 4,
+      "reactions": 1,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "views": 6
     },
     {
       "date": "2026-11-20",
@@ -70,7 +88,7 @@
       "concept": null,
       "headline": "Plumbers: your website is ready.",
       "captionHook": "Plumbers: your website is ready.",
-      "score": 9.11,
+      "score": 9.21,
       "reach": 8,
       "reactions": 1,
       "comments": 0,
@@ -88,7 +106,7 @@
       "concept": null,
       "headline": "From a Facebook page to a real website.",
       "captionHook": "Is your coffee shop still just a Facebook page?",
-      "score": 9.03,
+      "score": 9.13,
       "reach": 9,
       "reactions": 1,
       "comments": 0,
@@ -106,7 +124,7 @@
       "concept": null,
       "headline": "Still waiting on a web designer?",
       "captionHook": "Your studio can have a real website before your next class starts.",
-      "score": 9.03,
+      "score": 9.13,
       "reach": 9,
       "reactions": 1,
       "comments": 0,
@@ -124,7 +142,7 @@
       "concept": "receipt-zero",
       "headline": "The line on your start-up receipt that costs $0.",
       "captionHook": "Quick quiz: which line on a new business's start-up receipt costs $0?",
-      "score": 8.86,
+      "score": 8.96,
       "reach": 11,
       "reactions": 1,
       "comments": 0,
@@ -142,7 +160,7 @@
       "concept": null,
       "headline": "Book your groomer from your phone.",
       "captionHook": "If you can text, you can run your business website.",
-      "score": 8.71,
+      "score": 8.75,
       "reach": 208,
       "reactions": 3,
       "comments": 1,
@@ -160,7 +178,7 @@
       "concept": null,
       "headline": "From Instagram-only to a real website.",
       "captionHook": "Your Instagram page is a great start, but it isn't a website.",
-      "score": 8.58,
+      "score": 8.69,
       "reach": 3,
       "reactions": 0,
       "comments": 0,
@@ -178,7 +196,7 @@
       "concept": null,
       "headline": "3 things every cleaning business website needs",
       "captionHook": "Running a cleaning business? Here are 3 things customers look for before they call.",
-      "score": 8.5,
+      "score": 8.61,
       "reach": 4,
       "reactions": 0,
       "comments": 0,
@@ -196,7 +214,7 @@
       "concept": null,
       "headline": "Looks great on every phone.",
       "captionHook": "Most of your customers will find you on their phone. What do they see?",
-      "score": 6.57,
+      "score": 6.62,
       "reach": 141,
       "reactions": 4,
       "comments": 0,
@@ -212,7 +230,7 @@
         {
           "value": "phone",
           "n": 1,
-          "avgScore": 9.94,
+          "avgScore": 9.98,
           "avgReach": 170,
           "follows": 2,
           "saves": 0,
@@ -222,7 +240,7 @@
         {
           "value": "devices",
           "n": 3,
-          "avgScore": 9.29,
+          "avgScore": 9.37,
           "avgReach": 75,
           "follows": 2,
           "saves": 0,
@@ -230,20 +248,20 @@
           "comments": 1
         },
         {
-          "value": "browser",
-          "n": 1,
-          "avgScore": 9.03,
-          "avgReach": 9,
+          "value": "custom",
+          "n": 2,
+          "avgScore": 9.27,
+          "avgReach": 8,
           "follows": 0,
           "saves": 0,
           "shares": 0,
           "comments": 0
         },
         {
-          "value": "custom",
+          "value": "browser",
           "n": 1,
-          "avgScore": 8.86,
-          "avgReach": 11,
+          "avgScore": 9.13,
+          "avgReach": 9,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -252,7 +270,7 @@
         {
           "value": "beforeafter",
           "n": 2,
-          "avgScore": 8.8,
+          "avgScore": 8.91,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -262,7 +280,7 @@
         {
           "value": "text",
           "n": 1,
-          "avgScore": 8.5,
+          "avgScore": 8.61,
           "avgReach": 4,
           "follows": 0,
           "saves": 0,
@@ -272,7 +290,7 @@
         {
           "value": "scroll",
           "n": 2,
-          "avgScore": 8.4,
+          "avgScore": 8.47,
           "avgReach": 74,
           "follows": 0,
           "saves": 0,
@@ -285,17 +303,16 @@
       "underTested": [
         "phone",
         "browser",
-        "text",
-        "custom"
+        "text"
       ]
     },
     "palette": {
       "rows": [
         {
           "value": "sun",
-          "n": 1,
-          "avgScore": 10.23,
-          "avgReach": 6,
+          "n": 2,
+          "avgScore": 9.95,
+          "avgReach": 5,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -304,7 +321,7 @@
         {
           "value": "navy",
           "n": 2,
-          "avgScore": 9.48,
+          "avgScore": 9.55,
           "avgReach": 90,
           "follows": 2,
           "saves": 0,
@@ -314,7 +331,7 @@
         {
           "value": "forest",
           "n": 4,
-          "avgScore": 9.11,
+          "avgScore": 9.2,
           "avgReach": 57,
           "follows": 2,
           "saves": 0,
@@ -324,7 +341,7 @@
         {
           "value": "coral",
           "n": 1,
-          "avgScore": 9.03,
+          "avgScore": 9.13,
           "avgReach": 9,
           "follows": 0,
           "saves": 0,
@@ -334,7 +351,7 @@
         {
           "value": "cream",
           "n": 2,
-          "avgScore": 8.68,
+          "avgScore": 8.79,
           "avgReach": 8,
           "follows": 0,
           "saves": 0,
@@ -344,7 +361,7 @@
         {
           "value": "sage",
           "n": 1,
-          "avgScore": 6.57,
+          "avgScore": 6.62,
           "avgReach": 141,
           "follows": 0,
           "saves": 0,
@@ -352,11 +369,10 @@
           "comments": 0
         }
       ],
-      "best": "navy",
+      "best": "sun",
       "bestForReach": "navy",
       "underTested": [
         "coral",
-        "sun",
         "sage"
       ]
     },
@@ -365,8 +381,18 @@
         {
           "value": "free",
           "n": 3,
-          "avgScore": 9.71,
+          "avgScore": 9.81,
           "avgReach": 8,
+          "follows": 0,
+          "saves": 0,
+          "shares": 0,
+          "comments": 0
+        },
+        {
+          "value": "engagement",
+          "n": 1,
+          "avgScore": 9.57,
+          "avgReach": 4,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -375,7 +401,7 @@
         {
           "value": "no-designer",
           "n": 1,
-          "avgScore": 9.03,
+          "avgScore": 9.13,
           "avgReach": 9,
           "follows": 0,
           "saves": 0,
@@ -385,7 +411,7 @@
         {
           "value": "trade-callout",
           "n": 2,
-          "avgScore": 8.8,
+          "avgScore": 8.91,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -395,7 +421,7 @@
         {
           "value": "before-after",
           "n": 2,
-          "avgScore": 8.8,
+          "avgScore": 8.91,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -405,7 +431,7 @@
         {
           "value": "mobile",
           "n": 3,
-          "avgScore": 8.41,
+          "avgScore": 8.45,
           "avgReach": 173,
           "follows": 4,
           "saves": 0,
@@ -426,7 +452,7 @@
         {
           "value": "beauty",
           "n": 2,
-          "avgScore": 9.48,
+          "avgScore": 9.55,
           "avgReach": 90,
           "follows": 2,
           "saves": 0,
@@ -436,7 +462,7 @@
         {
           "value": "trades",
           "n": 4,
-          "avgScore": 9.13,
+          "avgScore": 9.23,
           "avgReach": 8,
           "follows": 0,
           "saves": 0,
@@ -445,9 +471,9 @@
         },
         {
           "value": "pets",
-          "n": 1,
-          "avgScore": 8.71,
-          "avgReach": 208,
+          "n": 2,
+          "avgScore": 9.16,
+          "avgReach": 106,
           "follows": 2,
           "saves": 0,
           "shares": 1,
@@ -456,7 +482,7 @@
         {
           "value": "food",
           "n": 3,
-          "avgScore": 8.61,
+          "avgScore": 8.69,
           "avgReach": 52,
           "follows": 0,
           "saves": 0,
@@ -466,7 +492,7 @@
         {
           "value": "services",
           "n": 1,
-          "avgScore": 8.58,
+          "avgScore": 8.69,
           "avgReach": 3,
           "follows": 0,
           "saves": 0,
@@ -475,7 +501,7 @@
         }
       ],
       "best": "beauty",
-      "bestForReach": "beauty",
+      "bestForReach": "pets",
       "underTested": []
     },
     "headlineStyle": {
@@ -483,7 +509,7 @@
         {
           "value": "benefit",
           "n": 2,
-          "avgScore": 9.38,
+          "avgScore": 9.45,
           "avgReach": 108,
           "follows": 2,
           "saves": 0,
@@ -491,20 +517,20 @@
           "comments": 1
         },
         {
-          "value": "trade call-out",
-          "n": 1,
-          "avgScore": 9.11,
-          "avgReach": 8,
+          "value": "question",
+          "n": 2,
+          "avgScore": 9.35,
+          "avgReach": 6,
           "follows": 0,
           "saves": 0,
           "shares": 0,
           "comments": 0
         },
         {
-          "value": "question",
+          "value": "trade call-out",
           "n": 1,
-          "avgScore": 9.03,
-          "avgReach": 9,
+          "avgScore": 9.21,
+          "avgReach": 8,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -513,7 +539,7 @@
         {
           "value": "statement",
           "n": 6,
-          "avgScore": 8.87,
+          "avgScore": 8.95,
           "avgReach": 57,
           "follows": 2,
           "saves": 0,
@@ -523,7 +549,7 @@
         {
           "value": "tip list",
           "n": 1,
-          "avgScore": 8.5,
+          "avgScore": 8.61,
           "avgReach": 4,
           "follows": 0,
           "saves": 0,
@@ -540,7 +566,7 @@
         {
           "value": "relatable",
           "n": 2,
-          "avgScore": 9.32,
+          "avgScore": 9.37,
           "avgReach": 189,
           "follows": 4,
           "saves": 0,
@@ -548,23 +574,23 @@
           "comments": 1
         },
         {
+          "value": "question",
+          "n": 7,
+          "avgScore": 9.05,
+          "avgReach": 26,
+          "follows": 0,
+          "saves": 0,
+          "shares": 1,
+          "comments": 0
+        },
+        {
           "value": "statement",
           "n": 3,
-          "avgScore": 8.91,
+          "avgScore": 9.01,
           "avgReach": 7,
           "follows": 0,
           "saves": 0,
           "shares": 0,
-          "comments": 0
-        },
-        {
-          "value": "question",
-          "n": 6,
-          "avgScore": 8.87,
-          "avgReach": 30,
-          "follows": 0,
-          "saves": 0,
-          "shares": 1,
           "comments": 0
         }
       ],
@@ -578,36 +604,46 @@
     "wildcard": {
       "rows": [
         {
+          "value": "true",
+          "n": 2,
+          "avgScore": 9.27,
+          "avgReach": 8,
+          "follows": 0,
+          "saves": 0,
+          "shares": 0,
+          "comments": 0
+        },
+        {
           "value": "false",
           "n": 10,
-          "avgScore": 8.97,
+          "avgScore": 9.06,
           "avgReach": 57,
           "follows": 4,
           "saves": 0,
           "shares": 3,
           "comments": 1
-        },
-        {
-          "value": "true",
-          "n": 1,
-          "avgScore": 8.86,
-          "avgReach": 11,
-          "follows": 0,
-          "saves": 0,
-          "shares": 0,
-          "comments": 0
         }
       ],
-      "best": "false",
+      "best": "true",
       "bestForReach": "false",
       "underTested": []
     },
     "concept": {
       "rows": [
         {
+          "value": "a-or-b",
+          "n": 1,
+          "avgScore": 9.57,
+          "avgReach": 4,
+          "follows": 0,
+          "saves": 0,
+          "shares": 0,
+          "comments": 0
+        },
+        {
           "value": "receipt-zero",
           "n": 1,
-          "avgScore": 8.86,
+          "avgScore": 8.96,
           "avgReach": 11,
           "follows": 0,
           "saves": 0,
@@ -624,7 +660,7 @@
         {
           "value": "Thu",
           "n": 2,
-          "avgScore": 10.13,
+          "avgScore": 10.23,
           "avgReach": 7,
           "follows": 0,
           "saves": 0,
@@ -634,7 +670,7 @@
         {
           "value": "Wed",
           "n": 2,
-          "avgScore": 9.32,
+          "avgScore": 9.37,
           "avgReach": 189,
           "follows": 4,
           "saves": 0,
@@ -642,20 +678,20 @@
           "comments": 1
         },
         {
-          "value": "Tue",
-          "n": 1,
-          "avgScore": 9.03,
-          "avgReach": 9,
+          "value": "Sun",
+          "n": 2,
+          "avgScore": 9.27,
+          "avgReach": 8,
           "follows": 0,
           "saves": 0,
           "shares": 0,
           "comments": 0
         },
         {
-          "value": "Sun",
+          "value": "Tue",
           "n": 1,
-          "avgScore": 8.86,
-          "avgReach": 11,
+          "avgScore": 9.13,
+          "avgReach": 9,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -664,7 +700,7 @@
         {
           "value": "Fri",
           "n": 2,
-          "avgScore": 8.8,
+          "avgScore": 8.91,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -674,7 +710,7 @@
         {
           "value": "Sat",
           "n": 2,
-          "avgScore": 8.8,
+          "avgScore": 8.91,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -684,7 +720,7 @@
         {
           "value": "Mon",
           "n": 1,
-          "avgScore": 6.57,
+          "avgScore": 6.62,
           "avgReach": 141,
           "follows": 0,
           "saves": 0,
@@ -699,10 +735,16 @@
   },
   "topWildcards": [
     {
+      "date": "2026-11-29",
+      "concept": "a-or-b",
+      "template": "templates/a-or-b.html",
+      "score": 9.57
+    },
+    {
       "date": "2026-11-22",
       "concept": "receipt-zero",
       "template": "templates/receipt-zero.html",
-      "score": 8.86
+      "score": 8.96
     }
   ]
 }
