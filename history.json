@@ -933,5 +933,35 @@
     "status": "scheduled",
     "bufferPostId": "6b0fc3aec25c1952e83af912",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l04.jpg"
+  },
+  {
+    "date": "2026-12-04",
+    "libraryId": "l07",
+    "type": "Dog groomer",
+    "category": "pets",
+    "name": "Happy Tails Grooming",
+    "city": "Tampa",
+    "headline": "Can customers find you on Google?",
+    "headlineStyle": "question",
+    "angle": "leads",
+    "format": "phone",
+    "palette": "sage",
+    "wildcard": false,
+    "captionHook": "When someone searches for a groomer in your town, can they find you?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#doggroomer",
+      "#petgrooming",
+      "#tampa",
+      "#localbusiness",
+      "#freewebsite",
+      "#petbusiness"
+    ],
+    "mode": "explore",
+    "status": "scheduled",
+    "bufferPostId": "6b11152af0f85dd52c655487",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l07.jpg"
   }
 ]
