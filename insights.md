@@ -1,12 +1,12 @@
 # Websprout Instagram insights
 
-Updated: 2026-12-02 (Chicago)
+Updated: 2026-12-03 (Chicago)
 
 - 13 posts measured, so patterns are still tentative.
 - Follows matter most: all so far came from phone and devices layouts with mobile angles, the only posts with real reach (170-208).
 - Reach is very uneven (3 to 208); scores on tiny-reach posts are noisy.
 - Text, browser, beforeafter and custom layouts have had low reach so far; under-tested: phone, browser, text formats, coral and sage palettes.
-- Dec 3 is already scheduled (cream devices, landscaper, free angle). No new choice this run.
+- Dec 3 and Dec 4 are already scheduled (cream devices landscaper; sage phone dog groomer). No new choice this run.
 
 <!-- auto:start (written by analytics.py; do not edit by hand) -->
 ## Numbers (2026-12-03)

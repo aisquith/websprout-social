@@ -34,8 +34,8 @@
       "saves": 0,
       "follows": 2,
       "reach": 208,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.909Z",
-      "ageHours": 344.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 356.1
     },
     "sentAt": "2026-11-18T17:04:30.338Z",
     "metrics48h": {
@@ -102,8 +102,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 8,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.936Z",
-      "ageHours": 320.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 332.0
     },
     "sentAt": "2026-11-19T17:04:48.176Z",
     "hookStyle": "question",
@@ -165,8 +165,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 8,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.923Z",
-      "ageHours": 293.9
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 305.9
     },
     "sentAt": "2026-11-20T19:11:16.411Z",
     "metrics48h": {
@@ -233,8 +233,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 9,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.839Z",
-      "ageHours": 272.1
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 284.1
     },
     "sentAt": "2026-11-21T17:03:02.697Z",
     "metrics48h": {
@@ -303,8 +303,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 11,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.944Z",
-      "ageHours": 248.1
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 260.1
     },
     "sentAt": "2026-11-22T17:02:42.331Z",
     "metrics48h": {
@@ -372,8 +372,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 141,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.985Z",
-      "ageHours": 224.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 236.0
     },
     "sentAt": "2026-11-23T17:07:15.385Z",
     "metrics48h": {
@@ -441,8 +441,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 9,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.834Z",
-      "ageHours": 200.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 212.0
     },
     "sentAt": "2026-11-24T17:08:58.076Z",
     "metrics48h": {
@@ -510,8 +510,8 @@
       "saves": 0,
       "follows": 2,
       "reach": 170,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.844Z",
-      "ageHours": 176.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 188.0
     },
     "sentAt": "2026-11-25T17:06:31.692Z",
     "metrics48h": {
@@ -579,8 +579,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.837Z",
-      "ageHours": 152.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 164.0
     },
     "sentAt": "2026-11-26T17:05:24.470Z",
     "metrics48h": {
@@ -636,8 +636,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 4,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.925Z",
-      "ageHours": 128.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.307Z",
+      "ageHours": 140.0
     },
     "sentAt": "2026-11-27T17:06:50.195Z",
     "metrics48h": {
@@ -693,8 +693,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 3,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.921Z",
-      "ageHours": 104.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.306Z",
+      "ageHours": 116.1
     },
     "sentAt": "2026-11-28T17:04:08.527Z",
     "metrics48h": {
@@ -751,8 +751,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 4,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.907Z",
-      "ageHours": 80.1
+      "metricsUpdatedAt": "2026-12-03T03:22:21.306Z",
+      "ageHours": 92.1
     },
     "sentAt": "2026-11-29T17:03:23.675Z",
     "metrics48h": {
@@ -808,8 +808,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 5,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.928Z",
-      "ageHours": 56.0
+      "metricsUpdatedAt": "2026-12-03T03:22:21.306Z",
+      "ageHours": 68.0
     },
     "sentAt": "2026-11-30T17:07:53.934Z",
     "metrics48h": {
@@ -859,14 +859,14 @@
     "metrics": {
       "reactions": 2,
       "comments": 0,
-      "engagementRate": 40,
-      "views": 10,
+      "engagementRate": 33.33,
+      "views": 11,
       "shares": 0,
       "saves": 0,
       "follows": 0,
-      "reach": 5,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.843Z",
-      "ageHours": 32.0
+      "reach": 6,
+      "metricsUpdatedAt": "2026-12-03T03:22:21.306Z",
+      "ageHours": 44.0
     },
     "sentAt": "2026-12-01T17:08:44.504Z"
   },
@@ -894,13 +894,13 @@
       "reactions": 0,
       "comments": 0,
       "engagementRate": 0,
-      "views": 4,
+      "views": 7,
       "shares": 0,
       "saves": 0,
       "follows": 0,
-      "reach": 2,
-      "metricsUpdatedAt": "2026-12-02T19:24:11.918Z",
-      "ageHours": 8.0
+      "reach": 4,
+      "metricsUpdatedAt": "2026-12-03T03:22:21.306Z",
+      "ageHours": 20.0
     },
     "sentAt": "2026-12-02T17:07:34.414Z"
   },
