@@ -1002,5 +1002,36 @@
     "status": "scheduled",
     "bufferPostId": "6b11152af0f85dd52c655487",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l07.jpg"
+  },
+  {
+    "date": "2026-12-05",
+    "type": "Hair salon",
+    "category": "personal-care",
+    "name": "Cedar & Pine Salon",
+    "city": "Portland",
+    "headline": "Imagine waking up to this.",
+    "headlineStyle": "statement",
+    "angle": "leads",
+    "format": "custom",
+    "palette": "navy",
+    "wildcard": true,
+    "concept": "lock-screen",
+    "template": "templates/lock-screen.html",
+    "captionHook": "Quick question: what would you rather wake up to, a quiet phone or a booking request?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#hairsalon",
+      "#salonowner",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner",
+      "#onlinebooking"
+    ],
+    "mode": "wildcard",
+    "status": "scheduled",
+    "bufferPostId": "6b12672cd62958052296487c",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-05.jpg"
   }
 ]
