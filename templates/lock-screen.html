@@ -1,0 +1,31 @@
+<!-- Wildcard concept: lock-screen "new booking request" notification stack -->
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;overflow:hidden;font-family:-apple-system,"Segoe UI",Inter,Arial,sans-serif;background:radial-gradient(900px 700px at 80% 0%,{{ACCENT}}55,transparent 60%),{{BG}};color:{{INK}};position:relative}
+.tag{position:absolute;left:64px;top:56px;display:flex;align-items:center;gap:10px;font-size:26px;font-weight:700}
+.tag i{width:40px;height:40px;border-radius:11px;background:{{CHIP}};display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:22px}
+.clock{position:absolute;top:140px;left:0;right:0;text-align:center}
+.clock .d{font-size:30px;font-weight:600;opacity:.8}
+.clock .t{font-size:210px;font-weight:300;letter-spacing:-6px;line-height:1.05}
+.stack{position:absolute;left:64px;right:64px;top:480px}
+.n{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.22);border-radius:36px;padding:28px 32px;margin-bottom:22px;display:flex;gap:24px;align-items:flex-start;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.ic{flex:none;width:76px;height:76px;border-radius:20px;background:{{CHIP}};display:flex;align-items:center;justify-content:center;font-size:42px}
+.n b{display:block;font-size:34px;font-weight:750;margin-bottom:4px}
+.n span{display:block;font-size:30px;line-height:1.3;opacity:.85}
+.n em{margin-left:auto;font-style:normal;font-size:24px;opacity:.6;flex:none}
+.n.big{background:rgba(255,255,255,.2)}
+.hl{position:absolute;left:64px;right:64px;bottom:150px;font-size:70px;font-weight:850;letter-spacing:-2px;line-height:1.05}
+.hl span{color:{{ACCENT}}}
+.sub{position:absolute;left:64px;right:64px;bottom:96px;font-size:30px;opacity:.85}
+.foot{position:absolute;left:64px;bottom:40px;font-size:28px;font-weight:800}.foot span{color:{{ACCENT}}}
+</style>
+<div class="tag"><i>🌱</i>Websprout</div>
+<div class="clock"><div class="d">Saturday, December 5</div><div class="t">6:42</div></div>
+<div class="stack">
+<div class="n big"><div class="ic">📅</div><div><b>New booking request</b><span>Dana wants a {{TYPE}} appointment this Friday at 3pm.</span></div><em>now</em></div>
+<div class="n"><div class="ic">💬</div><div><b>New message</b><span>Hi! Are you open on Saturdays?</span></div><em>2m</em></div>
+<div class="n"><div class="ic">📞</div><div><b>Contact form</b><span>Someone found {{NAME}} on their phone.</span></div><em>9m</em></div>
+</div>
+<div class="hl">Imagine waking up to <span>this.</span></div>
+<div class="sub">{{SUB}}</div>
+<div class="foot"><span>🌱</span> websprout.app</div>
