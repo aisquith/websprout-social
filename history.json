@@ -1072,5 +1072,35 @@
     "status": "scheduled",
     "bufferPostId": "6b12672cd62958052296487c",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-05.jpg"
+  },
+  {
+    "date": "2026-12-06",
+    "libraryId": "l05",
+    "type": "Roofer",
+    "category": "trades",
+    "name": "Summit Ridge Roofing",
+    "city": "Denver",
+    "headline": "3 things every roofer website needs",
+    "headlineStyle": "tip list",
+    "angle": "trade-callout",
+    "format": "text",
+    "palette": "sun",
+    "wildcard": false,
+    "captionHook": "3 things every roofer website needs, and none of them are fancy.",
+    "hookStyle": "number",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#roofing",
+      "#roofer",
+      "#contractor",
+      "#tradesbusiness",
+      "#denver",
+      "#localbusiness"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b13b7ffa9e9f3efc00e578c",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l05.jpg"
   }
 ]
