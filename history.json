@@ -1141,5 +1141,34 @@
     "status": "scheduled",
     "bufferPostId": "6b13b7ffa9e9f3efc00e578c",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/library/l05.jpg"
+  },
+  {
+    "date": "2026-12-07",
+    "type": "Bakery",
+    "category": "food",
+    "name": "Golden Crust Bakery",
+    "city": "Austin",
+    "headline": "Your website, live in 10 seconds.",
+    "headlineStyle": "statement",
+    "angle": "speed",
+    "format": "phone",
+    "palette": "forest",
+    "wildcard": false,
+    "captionHook": "How long would it take you to get a real website online? With Websprout, about 10 seconds.",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#bakery",
+      "#bakeryowner",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner",
+      "#austintx"
+    ],
+    "mode": "exploit",
+    "status": "scheduled",
+    "bufferPostId": "6b150a37b4760ec00e554c16",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-07.jpg"
   }
 ]
