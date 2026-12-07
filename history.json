@@ -1209,5 +1209,34 @@
     "status": "scheduled",
     "bufferPostId": "6b150a37b4760ec00e554c16",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-07.jpg"
+  },
+  {
+    "date": "2026-12-08",
+    "type": "Florist",
+    "category": "florist",
+    "name": "Petal & Stem Florist",
+    "city": "Portland",
+    "headline": "No designer needed. Just your name.",
+    "headlineStyle": "statement",
+    "angle": "no-designer",
+    "format": "browser",
+    "palette": "cream",
+    "wildcard": false,
+    "captionHook": "You don't need a designer to look professional online. You just need your name.",
+    "hookStyle": "statement",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#florist",
+      "#floristsofinstagram",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner",
+      "#portlandor"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b165bc566486dea50ae4878",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-08.jpg"
   }
 ]
