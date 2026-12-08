@@ -1,12 +1,12 @@
 # Websprout Instagram insights
 
-Updated: 2026-12-07 (Chicago)
+Updated: 2026-12-08 (Chicago)
 
 - 18 posts measured, so patterns are still tentative.
 - Scores are tightly bunched (phone 11.6, devices 11.0, browser 10.5, scroll 9.5); no layout clearly wins, reach drives the score.
 - Wildcards (10.75) score the same as standard posts (10.77); keep them for variety, not as a boost.
 - Statement hooks edge out questions slightly (11.2 vs 10.8); number and how-to hooks are untested.
-- Under-tested: browser format and the speed angle. Dec 8 (browser, cream, no-designer) is already scheduled; no new choice this run.
+- Under-tested: browser format and the speed angle. Dec 9 (devices, coral, mobile angle, exploit) is scheduled; the library is fully used so images are now freshly generated.
 
 <!-- auto:start (written by analytics.py; do not edit by hand) -->
 ## Numbers (2026-12-08)

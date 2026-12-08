@@ -1277,5 +1277,34 @@
     "status": "scheduled",
     "bufferPostId": "6b165bc566486dea50ae4878",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-08.jpg"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "Pet sitter",
+    "category": "pets",
+    "name": "Sunrise Pet Sitting",
+    "city": "Austin",
+    "headline": "Book your pet sitter from your phone.",
+    "headlineStyle": "statement",
+    "angle": "mobile",
+    "format": "devices",
+    "palette": "coral",
+    "wildcard": false,
+    "captionHook": "Could your customers book you from their phone tonight?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#petsitter",
+      "#petsitting",
+      "#mobilefriendly",
+      "#localbusiness",
+      "#freewebsite",
+      "#austintx"
+    ],
+    "mode": "exploit",
+    "status": "scheduled",
+    "bufferPostId": "6b17ad57a28b87b0a4246088",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-09.jpg"
   }
 ]
