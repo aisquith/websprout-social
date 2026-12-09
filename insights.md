@@ -1,6 +1,6 @@
 # Websprout Instagram insights
 
-Updated: 2026-12-08 (Chicago, refreshed 19 measured posts)
+Updated: 2026-12-08 (Chicago, 19 measured posts)
 
 - 19 posts measured, so patterns are still tentative.
 - Scores are tightly bunched (phone 11.6, devices 11.0, browser 10.5, scroll 9.5); no layout clearly wins, reach drives the score.
