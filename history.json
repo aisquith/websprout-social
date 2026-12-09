@@ -1373,7 +1373,8 @@
       "#entrepreneur"
     ],
     "mode": "wildcard",
-    "status": "pending",
-    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-10.jpg"
+    "status": "scheduled",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-10.jpg",
+    "bufferPostId": "6b18fe8c3c1a4a5b6b5c0462"
   }
 ]
