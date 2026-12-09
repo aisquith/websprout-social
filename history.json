@@ -1345,5 +1345,35 @@
     "status": "scheduled",
     "bufferPostId": "6b17ad57a28b87b0a4246088",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-09.jpg"
+  },
+  {
+    "date": "2026-12-10",
+    "type": "House cleaner",
+    "category": "home-services",
+    "name": "Brightside Cleaning Co",
+    "city": "Columbus",
+    "headline": "The one to-do that's finally done.",
+    "headlineStyle": "statement",
+    "angle": "speed",
+    "format": "custom",
+    "palette": "sage",
+    "wildcard": true,
+    "concept": "sticky-todo",
+    "template": "templates/sticky-todo.html",
+    "captionHook": "What's the one thing on your to-do list that never gets done?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#smallbusinessowner",
+      "#todolist",
+      "#localbusiness",
+      "#freewebsite",
+      "#shopsmall",
+      "#entrepreneur"
+    ],
+    "mode": "wildcard",
+    "status": "pending",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-10.jpg"
   }
 ]
