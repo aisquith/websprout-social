@@ -1509,5 +1509,34 @@
     "status": "scheduled",
     "bufferPostId": "6b1c9edfe4127730e133aae6",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-12.jpg"
+  },
+  {
+    "date": "2026-12-13",
+    "type": "Dentist",
+    "category": "dental",
+    "name": "Lakeview Dental Studio",
+    "city": "Madison",
+    "headline": "Your next patient is searching right now.",
+    "headlineStyle": "statement",
+    "angle": "leads",
+    "format": "phone",
+    "palette": "navy",
+    "wildcard": false,
+    "captionHook": "Your next patient is probably searching on their phone right now.",
+    "hookStyle": "statement",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#dentist",
+      "#dentalpractice",
+      "#madison",
+      "#freewebsite",
+      "#localbusiness",
+      "#smallbusinessowner"
+    ],
+    "mode": "exploit",
+    "status": "scheduled",
+    "bufferPostId": "6b1d1d70eb81417f370088ce",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-13.jpg"
   }
 ]
