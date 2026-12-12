@@ -1480,5 +1480,34 @@
       "ageHours": 32.0
     },
     "sentAt": "2026-12-10T17:09:09.443Z"
+  },
+  {
+    "date": "2026-12-12",
+    "type": "Auto detailer",
+    "category": "auto",
+    "name": "Tulsa Shine Auto Detailing",
+    "city": "Tulsa",
+    "headline": "From a Yelp page to a real website.",
+    "headlineStyle": "statement",
+    "angle": "before-after",
+    "format": "beforeafter",
+    "palette": "sun",
+    "wildcard": false,
+    "captionHook": "Is your business only listed on Yelp or Facebook?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#autodetailing",
+      "#tulsa",
+      "#freewebsite",
+      "#smallbusinessowner",
+      "#localbusiness",
+      "#shopsmall"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b1c9edfe4127730e133aae6",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-12.jpg"
   }
 ]
