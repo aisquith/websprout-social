@@ -1,6 +1,6 @@
 # Websprout Instagram insights
 
-Updated: 2026-12-11 (Chicago, 22 measured posts)
+Updated: 2026-12-12 (Chicago, 22 measured posts)
 
 - 22 posts measured; patterns still tentative. Scores are tightly bunched (10-13) because nearly all posts reach under 10 people.
 - Reach drives results: the 3 posts with real reach (Barber shop 170, Dog Grooming 208, Bakery scroll 141) are the only ones with follows (4 total) and shares. All were mobile-angle posts.
