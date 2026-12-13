@@ -34,8 +34,8 @@
       "saves": 0,
       "follows": 2,
       "reach": 208,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.747Z",
-      "ageHours": 572.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.281Z",
+      "ageHours": 584.0
     },
     "sentAt": "2026-11-18T17:04:30.338Z",
     "metrics48h": {
@@ -50,7 +50,7 @@
       "metricsUpdatedAt": "2026-11-20T19:09:24.754Z",
       "ageHours": 50.4
     },
-    "score": 9.32,
+    "score": 9.35,
     "wildcard": false,
     "weekday": "Wed",
     "hookStyle": "relatable",
@@ -102,8 +102,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 8,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.741Z",
-      "ageHours": 548.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.279Z",
+      "ageHours": 560.0
     },
     "sentAt": "2026-11-19T17:04:48.176Z",
     "hookStyle": "question",
@@ -119,7 +119,7 @@
       "metricsUpdatedAt": "2026-11-21T19:10:14.1Z",
       "ageHours": 56.0
     },
-    "score": 11.77,
+    "score": 11.84,
     "weekday": "Thu",
     "metrics7d": {
       "reactions": 2,
@@ -165,8 +165,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 8,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.739Z",
-      "ageHours": 521.9
+      "metricsUpdatedAt": "2026-12-12T19:40:22.290Z",
+      "ageHours": 533.9
     },
     "sentAt": "2026-11-20T19:11:16.411Z",
     "metrics48h": {
@@ -180,7 +180,7 @@
       "metricsUpdatedAt": "2026-11-22T19:10:45.4Z",
       "ageHours": 53.9
     },
-    "score": 10.85,
+    "score": 10.91,
     "weekday": "Fri",
     "metrics7d": {
       "reactions": 1,
@@ -233,8 +233,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 9,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.714Z",
-      "ageHours": 500.1
+      "metricsUpdatedAt": "2026-12-12T19:40:22.268Z",
+      "ageHours": 512.1
     },
     "sentAt": "2026-11-21T17:03:02.697Z",
     "metrics48h": {
@@ -249,7 +249,7 @@
       "metricsUpdatedAt": "2026-11-23T19:11:03.794Z",
       "ageHours": 56.1
     },
-    "score": 10.75,
+    "score": 10.81,
     "weekday": "Sat",
     "metrics7d": {
       "reactions": 1,
@@ -303,8 +303,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 11,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.764Z",
-      "ageHours": 476.1
+      "metricsUpdatedAt": "2026-12-12T19:40:22.287Z",
+      "ageHours": 488.1
     },
     "sentAt": "2026-11-22T17:02:42.331Z",
     "metrics48h": {
@@ -319,7 +319,7 @@
       "metricsUpdatedAt": "2026-11-24T19:14:22.216Z",
       "ageHours": 56.1
     },
-    "score": 10.55,
+    "score": 10.62,
     "weekday": "Sun",
     "metrics7d": {
       "reactions": 1,
@@ -372,8 +372,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 141,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.713Z",
-      "ageHours": 452.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.319Z",
+      "ageHours": 464.0
     },
     "sentAt": "2026-11-23T17:07:15.385Z",
     "metrics48h": {
@@ -388,7 +388,7 @@
       "metricsUpdatedAt": "2026-11-25T19:14:32.445Z",
       "ageHours": 56.0
     },
-    "score": 7.35,
+    "score": 7.38,
     "weekday": "Mon",
     "metrics7d": {
       "reactions": 4,
@@ -441,8 +441,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 9,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.730Z",
-      "ageHours": 428.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.285Z",
+      "ageHours": 440.0
     },
     "sentAt": "2026-11-24T17:08:58.076Z",
     "metrics48h": {
@@ -457,7 +457,7 @@
       "metricsUpdatedAt": "2026-11-26T19:15:41.491Z",
       "ageHours": 59.0
     },
-    "score": 10.75,
+    "score": 10.81,
     "weekday": "Tue",
     "metrics7d": {
       "reactions": 1,
@@ -510,8 +510,8 @@
       "saves": 0,
       "follows": 2,
       "reach": 170,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.757Z",
-      "ageHours": 404.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.292Z",
+      "ageHours": 416.0
     },
     "sentAt": "2026-11-25T17:06:31.692Z",
     "metrics48h": {
@@ -526,7 +526,7 @@
       "metricsUpdatedAt": "2026-11-27T19:18:03.808Z",
       "ageHours": 56.0
     },
-    "score": 10.63,
+    "score": 10.66,
     "weekday": "Wed",
     "metrics7d": {
       "reactions": 5,
@@ -579,8 +579,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.765Z",
-      "ageHours": 380.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.269Z",
+      "ageHours": 392.0
     },
     "sentAt": "2026-11-26T17:05:24.470Z",
     "metrics48h": {
@@ -595,7 +595,7 @@
       "metricsUpdatedAt": "2026-11-28T19:20:34.530Z",
       "ageHours": 56.0
     },
-    "score": 11.99,
+    "score": 12.06,
     "weekday": "Thu",
     "metrics7d": {
       "reactions": 2,
@@ -648,8 +648,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 4,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.729Z",
-      "ageHours": 356.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.282Z",
+      "ageHours": 368.0
     },
     "sentAt": "2026-11-27T17:06:50.195Z",
     "metrics48h": {
@@ -664,7 +664,7 @@
       "metricsUpdatedAt": "2026-11-29T19:20:51.814Z",
       "ageHours": 56.0
     },
-    "score": 11.26,
+    "score": 11.33,
     "weekday": "Fri",
     "metrics7d": {
       "reactions": 1,
@@ -717,8 +717,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 3,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.765Z",
-      "ageHours": 332.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.267Z",
+      "ageHours": 344.0
     },
     "sentAt": "2026-11-28T17:04:08.527Z",
     "metrics48h": {
@@ -733,7 +733,7 @@
       "metricsUpdatedAt": "2026-12-01T05:22:01.169Z",
       "ageHours": 62.1
     },
-    "score": 11.37,
+    "score": 11.44,
     "weekday": "Sat",
     "metrics7d": {
       "reactions": 1,
@@ -787,8 +787,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 4,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.718Z",
-      "ageHours": 308.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.303Z",
+      "ageHours": 320.0
     },
     "sentAt": "2026-11-29T17:03:23.675Z",
     "metrics48h": {
@@ -803,7 +803,7 @@
       "metricsUpdatedAt": "2026-12-01T19:23:32.149Z",
       "ageHours": 56.1
     },
-    "score": 12.23,
+    "score": 12.29,
     "weekday": "Sun",
     "metrics7d": {
       "reactions": 2,
@@ -856,8 +856,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.760Z",
-      "ageHours": 284.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.327Z",
+      "ageHours": 296.0
     },
     "sentAt": "2026-11-30T17:07:53.934Z",
     "metrics48h": {
@@ -872,7 +872,7 @@
       "metricsUpdatedAt": "2026-12-02T19:24:11.928Z",
       "ageHours": 56.0
     },
-    "score": 11.99,
+    "score": 12.06,
     "weekday": "Mon",
     "metrics7d": {
       "reactions": 2,
@@ -925,8 +925,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 7,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.761Z",
-      "ageHours": 260.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.326Z",
+      "ageHours": 272.0
     },
     "sentAt": "2026-12-01T17:08:44.504Z",
     "metrics48h": {
@@ -941,7 +941,7 @@
       "metricsUpdatedAt": "2026-12-04T02:22:31.587Z",
       "ageHours": 59.0
     },
-    "score": 12.82,
+    "score": 12.88,
     "weekday": "Tue",
     "metrics7d": {
       "reactions": 3,
@@ -985,8 +985,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.753Z",
-      "ageHours": 236.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.298Z",
+      "ageHours": 248.0
     },
     "sentAt": "2026-12-02T17:07:34.414Z",
     "metrics48h": {
@@ -1001,7 +1001,7 @@
       "metricsUpdatedAt": "2026-12-04T19:26:35.744Z",
       "ageHours": 56.0
     },
-    "score": 10.11,
+    "score": 10.18,
     "weekday": "Wed",
     "metrics7d": {
       "reactions": 0,
@@ -1054,8 +1054,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.743Z",
-      "ageHours": 212.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.280Z",
+      "ageHours": 224.0
     },
     "sentAt": "2026-12-03T17:04:59.169Z",
     "metrics48h": {
@@ -1070,7 +1070,7 @@
       "metricsUpdatedAt": "2026-12-06T00:22:50.890Z",
       "ageHours": 56.0
     },
-    "score": 11.99,
+    "score": 12.06,
     "weekday": "Thu",
     "metrics7d": {
       "reactions": 2,
@@ -1123,8 +1123,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.744Z",
-      "ageHours": 188.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.297Z",
+      "ageHours": 200.0
     },
     "sentAt": "2026-12-04T17:05:58.332Z",
     "metrics48h": {
@@ -1139,7 +1139,7 @@
       "metricsUpdatedAt": "2026-12-06T23:23:00.846Z",
       "ageHours": 56.0
     },
-    "score": 11.99,
+    "score": 12.06,
     "weekday": "Fri",
     "metrics7d": {
       "reactions": 2,
@@ -1193,8 +1193,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 5,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.716Z",
-      "ageHours": 164.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.273Z",
+      "ageHours": 176.0
     },
     "sentAt": "2026-12-05T17:07:44.521Z",
     "metrics48h": {
@@ -1209,8 +1209,20 @@
       "metricsUpdatedAt": "2026-12-07T22:23:11.099Z",
       "ageHours": 56.0
     },
-    "score": 10.2,
-    "weekday": "Sat"
+    "score": 10.27,
+    "weekday": "Sat",
+    "metrics7d": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 9,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 5,
+      "metricsUpdatedAt": "2026-12-12T19:40:22.273Z",
+      "ageHours": 176.0
+    }
   },
   {
     "date": "2026-12-06",
@@ -1250,8 +1262,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 7,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.717Z",
-      "ageHours": 140.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.283Z",
+      "ageHours": 152.0
     },
     "sentAt": "2026-12-06T17:04:50.110Z",
     "metrics48h": {
@@ -1266,7 +1278,7 @@
       "metricsUpdatedAt": "2026-12-08T21:23:22.308Z",
       "ageHours": 56.0
     },
-    "score": 10.95,
+    "score": 11.01,
     "weekday": "Sun"
   },
   {
@@ -1306,8 +1318,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 7,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.734Z",
-      "ageHours": 116.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.305Z",
+      "ageHours": 128.0
     },
     "sentAt": "2026-12-07T17:07:43.507Z",
     "metrics48h": {
@@ -1322,7 +1334,7 @@
       "metricsUpdatedAt": "2026-12-09T20:23:32.068Z",
       "ageHours": 56.0
     },
-    "score": 11.88,
+    "score": 11.95,
     "weekday": "Mon"
   },
   {
@@ -1362,8 +1374,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 6,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.712Z",
-      "ageHours": 91.9
+      "metricsUpdatedAt": "2026-12-12T19:40:22.278Z",
+      "ageHours": 103.9
     },
     "sentAt": "2026-12-08T17:10:34.689Z",
     "metrics48h": {
@@ -1378,7 +1390,7 @@
       "metricsUpdatedAt": "2026-12-11T19:38:23.712Z",
       "ageHours": 79.9
     },
-    "score": 11.05,
+    "score": 11.12,
     "weekday": "Tue"
   },
   {
@@ -1418,8 +1430,8 @@
       "saves": 0,
       "follows": 0,
       "reach": 7,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.715Z",
-      "ageHours": 68.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.276Z",
+      "ageHours": 80.0
     },
     "sentAt": "2026-12-09T17:07:48.154Z",
     "metrics48h": {
@@ -1434,7 +1446,7 @@
       "metricsUpdatedAt": "2026-12-11T19:38:23.715Z",
       "ageHours": 56.0
     },
-    "score": 10.95,
+    "score": 11.01,
     "weekday": "Wed"
   },
   {
@@ -1476,10 +1488,24 @@
       "saves": 0,
       "follows": 0,
       "reach": 5,
-      "metricsUpdatedAt": "2026-12-11T19:38:23.748Z",
-      "ageHours": 44.0
+      "metricsUpdatedAt": "2026-12-12T19:40:22.324Z",
+      "ageHours": 56.0
     },
-    "sentAt": "2026-12-10T17:09:09.443Z"
+    "sentAt": "2026-12-10T17:09:09.443Z",
+    "metrics48h": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 20,
+      "views": 12,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 5,
+      "metricsUpdatedAt": "2026-12-12T19:40:22.324Z",
+      "ageHours": 56.0
+    },
+    "score": 11.22,
+    "weekday": "Thu"
   },
   {
     "date": "2026-12-12",
@@ -1506,9 +1532,22 @@
       "#shopsmall"
     ],
     "mode": "default",
-    "status": "scheduled",
+    "status": "sent",
     "bufferPostId": "6b1c9edfe4127730e133aae6",
-    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-12.jpg"
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-12.jpg",
+    "metrics": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 50,
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 2,
+      "metricsUpdatedAt": "2026-12-12T19:40:22.294Z",
+      "ageHours": 8.0
+    },
+    "sentAt": "2026-12-12T17:06:06.033Z"
   },
   {
     "date": "2026-12-13",
