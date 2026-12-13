@@ -1577,5 +1577,34 @@
     "status": "scheduled",
     "bufferPostId": "6b1d1d70eb81417f370088ce",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-13.jpg"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "Plumber",
+    "category": "trades",
+    "name": "Harbor Plumbing Co",
+    "city": "Duluth",
+    "headline": "Every call is a customer. Make it easy.",
+    "headlineStyle": "statement",
+    "angle": "leads",
+    "format": "scroll",
+    "palette": "coral",
+    "wildcard": false,
+    "captionHook": "Every missed call is a customer who called the next plumber.",
+    "hookStyle": "statement",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#plumber",
+      "#plumbing",
+      "#duluth",
+      "#freewebsite",
+      "#localbusiness",
+      "#tradesbusiness"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b1e44c7cc218f1d978d17ae",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-14.jpg"
   }
 ]
