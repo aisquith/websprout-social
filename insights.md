@@ -1,14 +1,15 @@
 # Websprout Instagram insights
 
-Updated: 2026-12-12
+Updated: 2026-12-14
 
-- 22 posts measured; patterns still tentative. Scores are tightly bunched (10-13) because nearly all posts reach under 10 people.
-- Reach drives results: the 3 posts with real reach (Barber shop 170, Dog Grooming 208, Bakery scroll 141) are the only ones with follows (4 total) and shares. All were mobile-angle posts.
-- Phone layout and statement hooks score slightly best; number and how-to hooks are untested.
-- Choice for Dec 12 (Sat): library is empty, so a fresh before/after post in sun (best palette), Yelp-to-website angle, Auto detailer in Tulsa.
+- 23 posts measured; patterns still tentative. Scores are tightly bunched (about 10-12) because most posts reach few people.
+- Phone layout (11.9) and sun/coral palettes score slightly best; scroll and mobile-angle posts trail, but reach, not design, is the main driver.
+- Posts with real reach are the only ones that earned follows and shares, so follows and saves remain the signals to watch.
+- Number and how-to hooks are still untested; worth trying soon.
+- Choice: Dec 14 (Mon) is already scheduled in Buffer (plumber, scroll, coral), so no new post was needed this run.
 
 <!-- auto:start (written by analytics.py; do not edit by hand) -->
-## Numbers (2026-12-13)
+## Numbers (2026-12-14)
 
 Posts measured (48h+ old): 23
 Account average: score 10.79 per 100 reached, reach 28.
