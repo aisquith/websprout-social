@@ -1631,5 +1631,34 @@
     "status": "scheduled",
     "bufferPostId": "6b1e44c7cc218f1d978d17ae",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-14.jpg"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "Nail salon",
+    "category": "beauty",
+    "name": "Velvet & Vine Nails",
+    "city": "Tulsa",
+    "headline": "Nail salon website: under 10 seconds.",
+    "headlineStyle": "statement",
+    "angle": "speed",
+    "format": "devices",
+    "palette": "sun",
+    "wildcard": false,
+    "captionHook": "10 seconds. That's how long it takes to go from \"I need a website\" to having one.",
+    "hookStyle": "number",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#nailsalon",
+      "#nailtech",
+      "#tulsa",
+      "#freewebsite",
+      "#localbusiness",
+      "#beautybusiness"
+    ],
+    "mode": "exploit",
+    "status": "scheduled",
+    "bufferPostId": "6b1f96425f81751efe54bd7a",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-15.jpg"
   }
 ]

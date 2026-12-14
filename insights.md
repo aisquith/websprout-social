@@ -6,7 +6,7 @@ Updated: 2026-12-14
 - Phone layout (11.9) and sun/coral palettes score slightly best; scroll and mobile-angle posts trail, but reach, not design, is the main driver.
 - Posts with real reach are the only ones that earned follows and shares, so follows and saves remain the signals to watch.
 - Number and how-to hooks are still untested; worth trying soon.
-- Choice: Dec 14 (Mon) is already scheduled in Buffer (plumber, scroll, coral), so no new post was needed this run.
+- Choice: Dec 15 is a fresh image (library empty): nail salon, devices, sun palette, speed angle, number hook (untested) - exploiting best palette/angle while trying a new hook.
 
 <!-- auto:start (written by analytics.py; do not edit by hand) -->
 ## Numbers (2026-12-14)
