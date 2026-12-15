@@ -1699,5 +1699,34 @@
     "status": "scheduled",
     "bufferPostId": "6b1f96425f81751efe54bd7a",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-15.jpg"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "Barber shop",
+    "category": "beauty",
+    "name": "Sharp Edge Barbers",
+    "city": "Boise",
+    "headline": "Your barber shop, on every phone.",
+    "headlineStyle": "statement",
+    "angle": "mobile",
+    "format": "phone",
+    "palette": "forest",
+    "wildcard": false,
+    "captionHook": "Most of your customers will find you on their phone first. Does your website look good there?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#barbershop",
+      "#barber",
+      "#boise",
+      "#freewebsite",
+      "#localbusiness",
+      "#mobilefriendly"
+    ],
+    "mode": "exploit",
+    "status": "scheduled",
+    "bufferPostId": "6b20e6fda5cb3e7f610d7ef8",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-16.jpg"
   }
 ]
