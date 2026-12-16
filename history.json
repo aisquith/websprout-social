@@ -1767,5 +1767,34 @@
     "status": "scheduled",
     "bufferPostId": "6b20e6fda5cb3e7f610d7ef8",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-16.jpg"
+  },
+  {
+    "date": "2026-12-17",
+    "type": "Wedding florist",
+    "category": "florist",
+    "name": "Desert Bloom Florals",
+    "city": "Tucson",
+    "headline": "Your florist website is free to publish.",
+    "headlineStyle": "statement",
+    "angle": "free",
+    "format": "browser",
+    "palette": "cream",
+    "wildcard": false,
+    "captionHook": "What if your website cost nothing to publish?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#florist",
+      "#weddingflorist",
+      "#tucson",
+      "#freewebsite",
+      "#localbusiness",
+      "#shopsmall"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b22388eff6a692064774706",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-17.jpg"
   }
 ]
