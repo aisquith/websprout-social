@@ -1835,5 +1835,35 @@
     "status": "scheduled",
     "bufferPostId": "6b22388eff6a692064774706",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-17.jpg"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "Barbershop",
+    "category": "general",
+    "name": "Websprout",
+    "city": "Austin",
+    "headline": "Myth or fact: you need a designer?",
+    "headlineStyle": "question",
+    "angle": "no-designer",
+    "format": "custom",
+    "palette": "navy",
+    "wildcard": true,
+    "concept": "myth-fact",
+    "template": "templates/myth-fact.html",
+    "captionHook": "Myth or fact: you need a designer and a big budget to get a website?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#smallbusinessowner",
+      "#localbusiness",
+      "#freewebsite",
+      "#shopsmall",
+      "#entrepreneur"
+    ],
+    "mode": "wildcard",
+    "status": "scheduled",
+    "bufferPostId": "6b238ad44de1011d2904785f",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-18.jpg"
   }
 ]
