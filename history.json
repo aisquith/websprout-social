@@ -1904,5 +1904,33 @@
     "status": "scheduled",
     "bufferPostId": "6b238ad44de1011d2904785f",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-18.jpg"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "Pet sitter",
+    "category": "pets",
+    "name": "Happy Tails Pet Sitting",
+    "city": "Tulsa",
+    "headline": "Pet sitter website in 10 seconds.",
+    "headlineStyle": "statement",
+    "angle": "speed",
+    "format": "phone",
+    "palette": "sun",
+    "wildcard": false,
+    "captionHook": "How do you get a website for your pet sitting business in about 10 seconds?",
+    "hookStyle": "how-to",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#petsitter",
+      "#tulsa",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner"
+    ],
+    "mode": "explore",
+    "status": "scheduled",
+    "bufferPostId": "6b24db924242b7afb633bddf",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-19.jpg"
   }
 ]

@@ -7,7 +7,7 @@ Updated: 2026-12-18
 - Wildcards (4 of 27) score about average (11.5 vs 11.6) with little reach, so they are neither helping nor hurting yet.
 - Reach drives results more than design: the few posts that reached 100+ people earned all the follows and shares.
 - How-to hooks are still untested.
-- Choice: Dec 18 (myth-fact wildcard) is already scheduled in Buffer; no new post needed this run.
+- Choice: Dec 19 is a standard post (phone layout, sun palette, how-to hook, both under-tested or top-scoring) after the Dec 18 wildcard; it is scheduled in Buffer.
 
 <!-- auto:start (written by analytics.py; do not edit by hand) -->
 ## Numbers (2026-12-18)
