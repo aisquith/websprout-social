@@ -1959,5 +1959,33 @@
     "status": "scheduled",
     "bufferPostId": "6b24db924242b7afb633bddf",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-19.jpg"
+  },
+  {
+    "date": "2026-12-20",
+    "type": "House cleaner",
+    "category": "home-services",
+    "name": "Sparkle Home Cleaning",
+    "city": "Boise",
+    "headline": "Customers search. Can they find you?",
+    "headlineStyle": "question",
+    "angle": "leads",
+    "format": "beforeafter",
+    "palette": "sage",
+    "wildcard": false,
+    "captionHook": "When someone searches for your cleaning business, what do they find?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#housecleaning",
+      "#boise",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b262dba26775268ff335d2e",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-20.jpg"
   }
 ]
