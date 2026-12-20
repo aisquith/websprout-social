@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T01:06+00:00",
-  "measuredPosts": 28,
+  "updated": "2026-12-20T01:06+00:00",
+  "measuredPosts": 29,
   "tentative": false,
   "accountAverage": {
-    "score": 11.28,
-    "reach": 24
+    "score": 11.32,
+    "reach": 23
   },
   "posts": [
     {
@@ -16,7 +16,7 @@
       "concept": null,
       "headline": "No designer. No templates. Just your salon.",
       "captionHook": "You don't need a designer to look professional online.",
-      "score": 13.34,
+      "score": 13.39,
       "reach": 7,
       "reactions": 3,
       "comments": 0,
@@ -34,7 +34,7 @@
       "concept": "a-or-b",
       "headline": "Which homepage would you click?",
       "captionHook": "Be honest: which homepage would you click, A or B?",
-      "score": 12.77,
+      "score": 12.81,
       "reach": 4,
       "reactions": 2,
       "comments": 0,
@@ -52,7 +52,7 @@
       "concept": null,
       "headline": "From a Yelp page to a real website.",
       "captionHook": "Is your business only listed on Yelp or Facebook?",
-      "score": 12.64,
+      "score": 12.69,
       "reach": 5,
       "reactions": 2,
       "comments": 0,
@@ -70,7 +70,7 @@
       "concept": null,
       "headline": "Food truck website. Free to publish.",
       "captionHook": "One website. Zero dollars to publish. Sound too good for a food truck?",
-      "score": 12.52,
+      "score": 12.57,
       "reach": 6,
       "reactions": 2,
       "comments": 0,
@@ -88,7 +88,7 @@
       "concept": null,
       "headline": "Electrician website: under 10 seconds.",
       "captionHook": "How long would it take you to get a real website online? Most owners guess weeks.",
-      "score": 12.52,
+      "score": 12.57,
       "reach": 6,
       "reactions": 2,
       "comments": 0,
@@ -106,7 +106,7 @@
       "concept": null,
       "headline": "Your landscaping website. Free to publish.",
       "captionHook": "What if your landscaping business had a real website by lunchtime, and it cost nothing to publish?",
-      "score": 12.52,
+      "score": 12.57,
       "reach": 6,
       "reactions": 2,
       "comments": 0,
@@ -124,7 +124,7 @@
       "concept": null,
       "headline": "Can customers find you on Google?",
       "captionHook": "When someone searches for a groomer in your town, can they find you?",
-      "score": 12.52,
+      "score": 12.57,
       "reach": 6,
       "reactions": 2,
       "comments": 0,
@@ -142,7 +142,7 @@
       "concept": null,
       "headline": "A free website for your landscaping business.",
       "captionHook": "Want a website without paying for one first? You can publish free.",
-      "score": 12.29,
+      "score": 12.34,
       "reach": 8,
       "reactions": 2,
       "comments": 0,
@@ -160,7 +160,7 @@
       "concept": null,
       "headline": "Your website, live in 10 seconds.",
       "captionHook": "How long would it take you to get a real website online? With Websprout, about 10 seconds.",
-      "score": 12.29,
+      "score": 12.34,
       "reach": 8,
       "reactions": 2,
       "comments": 0,
@@ -178,7 +178,7 @@
       "concept": null,
       "headline": "From Instagram-only to a real website.",
       "captionHook": "Your Instagram page is a great start, but it isn't a website.",
-      "score": 11.92,
+      "score": 11.96,
       "reach": 3,
       "reactions": 1,
       "comments": 0,
@@ -196,7 +196,7 @@
       "concept": null,
       "headline": "3 things every cleaning business website needs",
       "captionHook": "Running a cleaning business? Here are 3 things customers look for before they call.",
-      "score": 11.8,
+      "score": 11.85,
       "reach": 4,
       "reactions": 1,
       "comments": 0,
@@ -214,7 +214,7 @@
       "concept": null,
       "headline": "Your next patient is searching right now.",
       "captionHook": "Your next patient is probably searching on their phone right now.",
-      "score": 11.8,
+      "score": 11.85,
       "reach": 4,
       "reactions": 1,
       "comments": 0,
@@ -222,24 +222,6 @@
       "shares": 0,
       "follows": 0,
       "views": 12
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Nail salon",
-      "format": "devices",
-      "palette": "sun",
-      "angle": "speed",
-      "concept": null,
-      "headline": "Nail salon website: under 10 seconds.",
-      "captionHook": "10 seconds. That's how long it takes to go from \"I need a website\" to having one.",
-      "score": 11.8,
-      "reach": 4,
-      "reactions": 1,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "follows": 0,
-      "views": 8
     },
     {
       "date": "2026-12-16",
@@ -250,7 +232,7 @@
       "concept": null,
       "headline": "Your barber shop, on every phone.",
       "captionHook": "Most of your customers will find you on their phone first. Does your website look good there?",
-      "score": 11.8,
+      "score": 11.85,
       "reach": 4,
       "reactions": 1,
       "comments": 0,
@@ -268,7 +250,7 @@
       "concept": "sticky-todo",
       "headline": "The one to-do that's finally done.",
       "captionHook": "What's the one thing on your to-do list that never gets done?",
-      "score": 11.69,
+      "score": 11.74,
       "reach": 5,
       "reactions": 1,
       "comments": 0,
@@ -276,6 +258,42 @@
       "shares": 0,
       "follows": 0,
       "views": 14
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Nail salon",
+      "format": "devices",
+      "palette": "sun",
+      "angle": "speed",
+      "concept": null,
+      "headline": "Nail salon website: under 10 seconds.",
+      "captionHook": "10 seconds. That's how long it takes to go from \"I need a website\" to having one.",
+      "score": 11.74,
+      "reach": 5,
+      "reactions": 1,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "views": 9
+    },
+    {
+      "date": "2026-12-17",
+      "type": "Wedding florist",
+      "format": "browser",
+      "palette": "cream",
+      "angle": "free",
+      "concept": null,
+      "headline": "Your florist website is free to publish.",
+      "captionHook": "What if your website cost nothing to publish?",
+      "score": 11.74,
+      "reach": 5,
+      "reactions": 1,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "views": 10
     },
     {
       "date": "2026-12-08",
@@ -286,7 +304,7 @@
       "concept": null,
       "headline": "No designer needed. Just your name.",
       "captionHook": "You don't need a designer to look professional online. You just need your name.",
-      "score": 11.58,
+      "score": 11.63,
       "reach": 6,
       "reactions": 1,
       "comments": 0,
@@ -304,7 +322,7 @@
       "concept": null,
       "headline": "Every call is a customer. Make it easy.",
       "captionHook": "Every missed call is a customer who called the next plumber.",
-      "score": 11.58,
+      "score": 11.63,
       "reach": 6,
       "reactions": 1,
       "comments": 0,
@@ -322,7 +340,7 @@
       "concept": null,
       "headline": "3 things every roofer website needs",
       "captionHook": "3 things every roofer website needs, and none of them are fancy.",
-      "score": 11.47,
+      "score": 11.52,
       "reach": 7,
       "reactions": 1,
       "comments": 0,
@@ -340,7 +358,7 @@
       "concept": null,
       "headline": "Book your pet sitter from your phone.",
       "captionHook": "Could your customers book you from their phone tonight?",
-      "score": 11.47,
+      "score": 11.52,
       "reach": 7,
       "reactions": 1,
       "comments": 0,
@@ -358,7 +376,7 @@
       "concept": null,
       "headline": "Plumbers: your website is ready.",
       "captionHook": "Plumbers: your website is ready.",
-      "score": 11.37,
+      "score": 11.41,
       "reach": 8,
       "reactions": 1,
       "comments": 0,
@@ -376,7 +394,7 @@
       "concept": null,
       "headline": "From a Facebook page to a real website.",
       "captionHook": "Is your coffee shop still just a Facebook page?",
-      "score": 11.26,
+      "score": 11.31,
       "reach": 9,
       "reactions": 1,
       "comments": 0,
@@ -394,7 +412,7 @@
       "concept": null,
       "headline": "Still waiting on a web designer?",
       "captionHook": "Your studio can have a real website before your next class starts.",
-      "score": 11.26,
+      "score": 11.31,
       "reach": 9,
       "reactions": 1,
       "comments": 0,
@@ -412,7 +430,7 @@
       "concept": "receipt-zero",
       "headline": "The line on your start-up receipt that costs $0.",
       "captionHook": "Quick quiz: which line on a new business's start-up receipt costs $0?",
-      "score": 11.06,
+      "score": 11.1,
       "reach": 11,
       "reactions": 1,
       "comments": 0,
@@ -430,7 +448,7 @@
       "concept": null,
       "headline": "Built for the phone in their pocket.",
       "captionHook": "Think about the last time you looked up a business. Phone in hand, right?",
-      "score": 10.84,
+      "score": 10.86,
       "reach": 170,
       "reactions": 5,
       "comments": 0,
@@ -448,7 +466,7 @@
       "concept": null,
       "headline": "3 things clients check before booking a trainer",
       "captionHook": "Thinking about booking a personal trainer? Most people check the same three things first.",
-      "score": 10.64,
+      "score": 10.68,
       "reach": 6,
       "reactions": 0,
       "comments": 0,
@@ -466,7 +484,7 @@
       "concept": "lock-screen",
       "headline": "Imagine waking up to this.",
       "captionHook": "Quick question: what would you rather wake up to, a quiet phone or a booking request?",
-      "score": 10.64,
+      "score": 10.68,
       "reach": 6,
       "reactions": 0,
       "comments": 0,
@@ -484,7 +502,7 @@
       "concept": null,
       "headline": "Book your groomer from your phone.",
       "captionHook": "If you can text, you can run your business website.",
-      "score": 9.51,
+      "score": 9.52,
       "reach": 208,
       "reactions": 3,
       "comments": 1,
@@ -502,7 +520,7 @@
       "concept": null,
       "headline": "Looks great on every phone.",
       "captionHook": "Most of your customers will find you on their phone. What do they see?",
-      "score": 7.58,
+      "score": 7.6,
       "reach": 141,
       "reactions": 4,
       "comments": 0,
@@ -518,7 +536,7 @@
         {
           "value": "phone",
           "n": 6,
-          "avgScore": 12.1,
+          "avgScore": 12.14,
           "avgReach": 33,
           "follows": 2,
           "saves": 0,
@@ -528,7 +546,7 @@
         {
           "value": "beforeafter",
           "n": 3,
-          "avgScore": 11.94,
+          "avgScore": 11.99,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -538,7 +556,7 @@
         {
           "value": "devices",
           "n": 7,
-          "avgScore": 11.64,
+          "avgScore": 11.67,
           "avgReach": 35,
           "follows": 2,
           "saves": 0,
@@ -548,7 +566,7 @@
         {
           "value": "custom",
           "n": 4,
-          "avgScore": 11.54,
+          "avgScore": 11.58,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -557,9 +575,9 @@
         },
         {
           "value": "browser",
-          "n": 2,
-          "avgScore": 11.42,
-          "avgReach": 8,
+          "n": 3,
+          "avgScore": 11.56,
+          "avgReach": 7,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -568,7 +586,7 @@
         {
           "value": "text",
           "n": 3,
-          "avgScore": 11.3,
+          "avgScore": 11.35,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -578,7 +596,7 @@
         {
           "value": "scroll",
           "n": 3,
-          "avgScore": 10.56,
+          "avgScore": 10.6,
           "avgReach": 51,
           "follows": 0,
           "saves": 0,
@@ -595,7 +613,7 @@
         {
           "value": "sun",
           "n": 5,
-          "avgScore": 12.24,
+          "avgScore": 12.27,
           "avgReach": 5,
           "follows": 0,
           "saves": 0,
@@ -605,7 +623,7 @@
         {
           "value": "coral",
           "n": 4,
-          "avgScore": 11.91,
+          "avgScore": 11.96,
           "avgReach": 7,
           "follows": 0,
           "saves": 0,
@@ -614,9 +632,9 @@
         },
         {
           "value": "cream",
-          "n": 4,
-          "avgScore": 11.74,
-          "avgReach": 7,
+          "n": 5,
+          "avgScore": 11.78,
+          "avgReach": 6,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -625,7 +643,7 @@
         {
           "value": "forest",
           "n": 7,
-          "avgScore": 11.67,
+          "avgScore": 11.71,
           "avgReach": 35,
           "follows": 2,
           "saves": 0,
@@ -635,7 +653,7 @@
         {
           "value": "navy",
           "n": 5,
-          "avgScore": 11.04,
+          "avgScore": 11.08,
           "avgReach": 39,
           "follows": 2,
           "saves": 0,
@@ -645,7 +663,7 @@
         {
           "value": "sage",
           "n": 3,
-          "avgScore": 10.6,
+          "avgScore": 10.64,
           "avgReach": 51,
           "follows": 0,
           "saves": 0,
@@ -662,28 +680,8 @@
         {
           "value": "engagement",
           "n": 1,
-          "avgScore": 12.77,
+          "avgScore": 12.81,
           "avgReach": 4,
-          "follows": 0,
-          "saves": 0,
-          "shares": 0,
-          "comments": 0
-        },
-        {
-          "value": "free",
-          "n": 4,
-          "avgScore": 12.1,
-          "avgReach": 8,
-          "follows": 0,
-          "saves": 0,
-          "shares": 0,
-          "comments": 0
-        },
-        {
-          "value": "speed",
-          "n": 4,
-          "avgScore": 12.07,
-          "avgReach": 6,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -692,6 +690,26 @@
         {
           "value": "no-designer",
           "n": 3,
+          "avgScore": 12.11,
+          "avgReach": 7,
+          "follows": 0,
+          "saves": 0,
+          "shares": 0,
+          "comments": 0
+        },
+        {
+          "value": "speed",
+          "n": 4,
+          "avgScore": 12.1,
+          "avgReach": 6,
+          "follows": 0,
+          "saves": 0,
+          "shares": 0,
+          "comments": 0
+        },
+        {
+          "value": "free",
+          "n": 5,
           "avgScore": 12.06,
           "avgReach": 7,
           "follows": 0,
@@ -702,7 +720,7 @@
         {
           "value": "before-after",
           "n": 3,
-          "avgScore": 11.94,
+          "avgScore": 11.99,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -712,7 +730,7 @@
         {
           "value": "trade-callout",
           "n": 3,
-          "avgScore": 11.55,
+          "avgScore": 11.59,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -722,7 +740,7 @@
         {
           "value": "leads",
           "n": 5,
-          "avgScore": 11.44,
+          "avgScore": 11.48,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -732,7 +750,7 @@
         {
           "value": "mobile",
           "n": 5,
-          "avgScore": 10.24,
+          "avgScore": 10.27,
           "avgReach": 106,
           "follows": 4,
           "saves": 0,
@@ -740,7 +758,7 @@
           "comments": 1
         }
       ],
-      "best": "free",
+      "best": "no-designer",
       "bestForReach": "mobile",
       "underTested": []
     },
@@ -749,7 +767,7 @@
         {
           "value": "auto",
           "n": 1,
-          "avgScore": 12.64,
+          "avgScore": 12.69,
           "avgReach": 5,
           "follows": 0,
           "saves": 0,
@@ -759,7 +777,7 @@
         {
           "value": "services",
           "n": 1,
-          "avgScore": 11.92,
+          "avgScore": 11.96,
           "avgReach": 3,
           "follows": 0,
           "saves": 0,
@@ -769,8 +787,18 @@
         {
           "value": "trades",
           "n": 8,
-          "avgScore": 11.83,
+          "avgScore": 11.87,
           "avgReach": 7,
+          "follows": 0,
+          "saves": 0,
+          "shares": 0,
+          "comments": 0
+        },
+        {
+          "value": "dental",
+          "n": 1,
+          "avgScore": 11.85,
+          "avgReach": 4,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -779,7 +807,7 @@
         {
           "value": "beauty",
           "n": 5,
-          "avgScore": 11.81,
+          "avgScore": 11.83,
           "avgReach": 39,
           "follows": 2,
           "saves": 0,
@@ -787,19 +815,9 @@
           "comments": 0
         },
         {
-          "value": "dental",
-          "n": 1,
-          "avgScore": 11.8,
-          "avgReach": 4,
-          "follows": 0,
-          "saves": 0,
-          "shares": 0,
-          "comments": 0
-        },
-        {
           "value": "home-services",
           "n": 1,
-          "avgScore": 11.69,
+          "avgScore": 11.74,
           "avgReach": 5,
           "follows": 0,
           "saves": 0,
@@ -808,8 +826,8 @@
         },
         {
           "value": "florist",
-          "n": 1,
-          "avgScore": 11.58,
+          "n": 2,
+          "avgScore": 11.69,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -819,7 +837,7 @@
         {
           "value": "pets",
           "n": 4,
-          "avgScore": 11.57,
+          "avgScore": 11.61,
           "avgReach": 56,
           "follows": 2,
           "saves": 0,
@@ -829,7 +847,7 @@
         {
           "value": "food",
           "n": 4,
-          "avgScore": 10.91,
+          "avgScore": 10.96,
           "avgReach": 41,
           "follows": 0,
           "saves": 0,
@@ -839,7 +857,7 @@
         {
           "value": "fitness",
           "n": 1,
-          "avgScore": 10.64,
+          "avgScore": 10.68,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -849,7 +867,7 @@
         {
           "value": "personal-care",
           "n": 1,
-          "avgScore": 10.64,
+          "avgScore": 10.68,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -866,7 +884,7 @@
         {
           "value": "number",
           "n": 1,
-          "avgScore": 12.52,
+          "avgScore": 12.57,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -876,7 +894,7 @@
         {
           "value": "question",
           "n": 3,
-          "avgScore": 12.18,
+          "avgScore": 12.23,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -885,9 +903,9 @@
         },
         {
           "value": "statement",
-          "n": 18,
-          "avgScore": 11.57,
-          "avgReach": 23,
+          "n": 19,
+          "avgScore": 11.62,
+          "avgReach": 22,
           "follows": 2,
           "saves": 0,
           "shares": 2,
@@ -896,7 +914,7 @@
         {
           "value": "trade call-out",
           "n": 1,
-          "avgScore": 11.37,
+          "avgScore": 11.41,
           "avgReach": 8,
           "follows": 0,
           "saves": 0,
@@ -906,7 +924,7 @@
         {
           "value": "tip list",
           "n": 3,
-          "avgScore": 11.3,
+          "avgScore": 11.35,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -916,7 +934,7 @@
         {
           "value": "benefit",
           "n": 2,
-          "avgScore": 10.9,
+          "avgScore": 10.93,
           "avgReach": 108,
           "follows": 2,
           "saves": 0,
@@ -933,7 +951,7 @@
         {
           "value": "statement",
           "n": 7,
-          "avgScore": 11.84,
+          "avgScore": 11.88,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -942,8 +960,8 @@
         },
         {
           "value": "question",
-          "n": 17,
-          "avgScore": 11.65,
+          "n": 18,
+          "avgScore": 11.7,
           "avgReach": 14,
           "follows": 0,
           "saves": 0,
@@ -953,7 +971,7 @@
         {
           "value": "number",
           "n": 2,
-          "avgScore": 11.64,
+          "avgScore": 11.63,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -963,7 +981,7 @@
         {
           "value": "relatable",
           "n": 2,
-          "avgScore": 10.18,
+          "avgScore": 10.19,
           "avgReach": 189,
           "follows": 4,
           "saves": 0,
@@ -981,9 +999,9 @@
       "rows": [
         {
           "value": "false",
-          "n": 24,
-          "avgScore": 11.6,
-          "avgReach": 27,
+          "n": 25,
+          "avgScore": 11.64,
+          "avgReach": 26,
           "follows": 4,
           "saves": 0,
           "shares": 3,
@@ -992,7 +1010,7 @@
         {
           "value": "true",
           "n": 4,
-          "avgScore": 11.54,
+          "avgScore": 11.58,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -1009,7 +1027,7 @@
         {
           "value": "a-or-b",
           "n": 1,
-          "avgScore": 12.77,
+          "avgScore": 12.81,
           "avgReach": 4,
           "follows": 0,
           "saves": 0,
@@ -1019,7 +1037,7 @@
         {
           "value": "sticky-todo",
           "n": 1,
-          "avgScore": 11.69,
+          "avgScore": 11.74,
           "avgReach": 5,
           "follows": 0,
           "saves": 0,
@@ -1029,7 +1047,7 @@
         {
           "value": "receipt-zero",
           "n": 1,
-          "avgScore": 11.06,
+          "avgScore": 11.1,
           "avgReach": 11,
           "follows": 0,
           "saves": 0,
@@ -1039,7 +1057,7 @@
         {
           "value": "lock-screen",
           "n": 1,
-          "avgScore": 10.64,
+          "avgScore": 10.68,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -1055,8 +1073,8 @@
       "rows": [
         {
           "value": "Thu",
-          "n": 4,
-          "avgScore": 12.25,
+          "n": 5,
+          "avgScore": 12.19,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -1066,8 +1084,8 @@
         {
           "value": "Tue",
           "n": 4,
-          "avgScore": 12.0,
-          "avgReach": 6,
+          "avgScore": 12.02,
+          "avgReach": 7,
           "follows": 0,
           "saves": 0,
           "shares": 0,
@@ -1076,7 +1094,7 @@
         {
           "value": "Fri",
           "n": 3,
-          "avgScore": 11.9,
+          "avgScore": 11.94,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -1086,7 +1104,7 @@
         {
           "value": "Sun",
           "n": 4,
-          "avgScore": 11.77,
+          "avgScore": 11.82,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -1096,7 +1114,7 @@
         {
           "value": "Sat",
           "n": 4,
-          "avgScore": 11.62,
+          "avgScore": 11.66,
           "avgReach": 6,
           "follows": 0,
           "saves": 0,
@@ -1106,7 +1124,7 @@
         {
           "value": "Mon",
           "n": 4,
-          "avgScore": 10.99,
+          "avgScore": 11.04,
           "avgReach": 40,
           "follows": 0,
           "saves": 0,
@@ -1116,7 +1134,7 @@
         {
           "value": "Wed",
           "n": 5,
-          "avgScore": 10.85,
+          "avgScore": 10.89,
           "avgReach": 79,
           "follows": 4,
           "saves": 0,
@@ -1134,25 +1152,25 @@
       "date": "2026-11-29",
       "concept": "a-or-b",
       "template": "templates/a-or-b.html",
-      "score": 12.77
+      "score": 12.81
     },
     {
       "date": "2026-12-10",
       "concept": "sticky-todo",
       "template": "templates/sticky-todo.html",
-      "score": 11.69
+      "score": 11.74
     },
     {
       "date": "2026-11-22",
       "concept": "receipt-zero",
       "template": "templates/receipt-zero.html",
-      "score": 11.06
+      "score": 11.1
     },
     {
       "date": "2026-12-05",
       "concept": "lock-screen",
       "template": "templates/lock-screen.html",
-      "score": 10.64
+      "score": 10.68
     }
   ]
 }
