@@ -147,3 +147,7 @@ Account average: score 11.32 per 100 reached, reach 23.
 | Mon | 4 | 11.04 | 40 | 0 | 0 | 1 | 0 |
 | Wed | 5 | 10.89 | 79 | 4 | 0 | 2 | 1 |
 <!-- auto:end -->
+
+
+<!-- run note -->
+Dec 21 pick (explore): Monday speed angle, scroll layout in coral (differs from the previous beforeafter/sage), how-to hook since it is the least-tested. The library is used up, so this was a freshly generated image.
