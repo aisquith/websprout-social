@@ -2093,5 +2093,34 @@
     "status": "scheduled",
     "bufferPostId": "6b277f3dcdca2b4c2a68d5bb",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-21.jpg"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "Tile installer",
+    "category": "trades",
+    "name": "Granite State Tile",
+    "city": "Manchester, NH",
+    "headline": "3 things every tile installer website needs",
+    "headlineStyle": "number",
+    "angle": "no-designer",
+    "format": "text",
+    "palette": "navy",
+    "wildcard": false,
+    "captionHook": "Is your website missing the basics? Here are 3 things every tile installer site needs, no designer required.",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#tileinstaller",
+      "#tile",
+      "#flooring",
+      "#manchesternh",
+      "#localbusiness",
+      "#freewebsite"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b28d0c3544619e1606a3ef3",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-22.jpg"
   }
 ]
