@@ -2161,5 +2161,35 @@
     "status": "scheduled",
     "bufferPostId": "6b28d0c3544619e1606a3ef3",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-22.jpg"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "Coffee shop",
+    "category": "food",
+    "name": "Juniper & Co",
+    "city": "Asheville, NC",
+    "headline": "Your business, on the cover.",
+    "headlineStyle": "statement",
+    "angle": "engagement",
+    "format": "custom",
+    "palette": "coral",
+    "wildcard": true,
+    "concept": "magazine-cover",
+    "template": "templates/magazine-cover.html",
+    "captionHook": "If your business made the cover of a magazine, what would the headline be?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#coffeeshop",
+      "#asheville",
+      "#localbusiness",
+      "#freewebsite",
+      "#shoplocal"
+    ],
+    "mode": "wildcard",
+    "status": "scheduled",
+    "bufferPostId": "6b2a219db3b57be55d28339f",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-23.jpg"
   }
 ]
