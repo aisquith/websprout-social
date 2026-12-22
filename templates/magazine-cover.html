@@ -1,0 +1,24 @@
+<!-- Wildcard concept: a magazine cover starring the local business and its new website. -->
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Georgia,"Times New Roman",serif;background:{{BG}};color:{{INK}};position:relative}
+.mast{position:absolute;left:0;right:0;top:40px;text-align:center;font-size:128px;font-weight:900;letter-spacing:-4px;line-height:1;text-transform:uppercase;font-family:Georgia,serif}
+.issue{position:absolute;left:64px;right:64px;top:210px;display:flex;justify-content:space-between;font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:24px;font-weight:700;letter-spacing:2px;border-top:3px solid {{INK}};border-bottom:3px solid {{INK}};padding:10px 0}
+.phone{position:absolute;left:350px;top:300px;width:380px;height:700px;border-radius:56px;background:#111;padding:14px;box-shadow:0 40px 90px rgba(0,0,0,.35);transform:rotate(2deg)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:44px;display:block}
+.cl{position:absolute;font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-weight:800;line-height:1.1;letter-spacing:-1px}
+.l1{left:64px;top:360px;width:260px;font-size:44px}
+.l2{right:64px;top:520px;width:250px;font-size:44px;text-align:right}
+.l3{left:64px;top:700px;width:250px;font-size:38px;color:{{SOFT}}}
+.big{position:absolute;left:64px;right:64px;bottom:140px;font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:66px;font-weight:900;letter-spacing:-2px;line-height:1.02;text-shadow:0 2px 0 rgba(0,0,0,.12)}
+.big span{color:{{ACCENT}}}
+.foot{position:absolute;left:64px;right:64px;bottom:50px;font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:32px;font-weight:800;display:flex;justify-content:space-between}
+</style>
+<div class="mast">{{NAME}}</div>
+<div class="issue"><span>THE SPECIAL EDITION</span><span>{{CITY}}</span><span>NOW ONLINE</span></div>
+<div class="cl l1">{{POINT1}}</div>
+<div class="cl l2">{{POINT2}}</div>
+<div class="cl l3">{{POINT3}}</div>
+<div class="phone"><img src="{{PHONE}}"></div>
+<div class="big">{{HEADLINE}}</div>
+<div class="foot"><span>🌱 Websprout</span><span>websprout.app</span></div>
