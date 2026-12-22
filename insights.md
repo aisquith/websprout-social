@@ -1,6 +1,6 @@
 # Websprout Instagram insights
 
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 - 30 posts measured; patterns still tentative. Scores are tightly bunched (about 11-14) because most posts reach only a handful of people.
 - Phone layout, sun palette and the speed angle lead slightly; trades is the top category.
