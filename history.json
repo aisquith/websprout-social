@@ -2230,5 +2230,33 @@
     "status": "scheduled",
     "bufferPostId": "6b2a219db3b57be55d28339f",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-23.jpg"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "Yoga studio",
+    "category": "wellness",
+    "name": "Willow Creek Yoga",
+    "city": "Boulder, CO",
+    "headline": "Free to publish. Really.",
+    "headlineStyle": "statement",
+    "angle": "free",
+    "format": "phone",
+    "palette": "sage",
+    "wildcard": false,
+    "captionHook": "Think a website has to cost a fortune before you've sold a single class?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#yogastudio",
+      "#boulder",
+      "#localbusiness",
+      "#freewebsite",
+      "#wellness"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b2b73c3b0f537c99f7d1f9d",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-24.jpg"
   }
 ]
