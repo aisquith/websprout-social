@@ -2297,5 +2297,34 @@
     "status": "scheduled",
     "bufferPostId": "6b2b73c3b0f537c99f7d1f9d",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-24.jpg"
+  },
+  {
+    "date": "2026-12-25",
+    "type": "HVAC technician",
+    "category": "trades",
+    "name": "Summit Heating & Air",
+    "city": "Denver, CO",
+    "headline": "Tradespeople: no site? Fix that today.",
+    "headlineStyle": "statement",
+    "angle": "trade-callout",
+    "format": "beforeafter",
+    "palette": "forest",
+    "wildcard": false,
+    "captionHook": "Plumber, electrician, HVAC tech: if customers can't find your site, they call the next name on the list.",
+    "hookStyle": "statement",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#hvac",
+      "#tradesbusiness",
+      "#denver",
+      "#localbusiness",
+      "#freewebsite",
+      "#contractor"
+    ],
+    "mode": "explore",
+    "status": "scheduled",
+    "bufferPostId": "6b2cc486a67e7d5caa78552d",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-25.jpg"
   }
 ]
