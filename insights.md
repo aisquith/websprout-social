@@ -1,12 +1,12 @@
 # Websprout Instagram insights
 
-Updated: 2026-12-24 (analytics refresh only; Dec 25 post already scheduled)
+Updated: 2026-12-25
 
 - 34 posts measured; patterns still tentative. Scores are tightly bunched because most posts reach only a handful of people.
 - Beforeafter layout, coral palette, the speed angle and the trades category lead the latest numbers.
 - Wildcards score about average with little reach, so they are neither helping nor hurting yet.
 - Reach drives results more than design: the few posts that reached 100+ people earned the follows and shares.
-- Choice: Dec 25 is already scheduled in Buffer (beforeafter, forest); no new post needed this run.
+- Choice: Dec 26 is a standard post (browser layout, cream palette) so the feed varies from the previous beforeafter/forest post; library is fully used, so a fresh image was generated.
 
 <!-- auto:start (written by analytics.py; do not edit by hand) -->
 ## Numbers (2026-12-25)

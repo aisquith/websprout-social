@@ -2365,5 +2365,34 @@
     "status": "scheduled",
     "bufferPostId": "6b2cc486a67e7d5caa78552d",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-25.jpg"
+  },
+  {
+    "date": "2026-12-26",
+    "type": "Tailor",
+    "category": "services",
+    "name": "Needle & Thread Tailoring",
+    "city": "Portland, OR",
+    "headline": "From word of mouth to a real website.",
+    "headlineStyle": "statement",
+    "angle": "before-after",
+    "format": "browser",
+    "palette": "cream",
+    "wildcard": false,
+    "captionHook": "Still getting customers by word of mouth alone? A real website helps the people who hear your name find you.",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#tailor",
+      "#alterations",
+      "#portland",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b2e16121444d0e1aa30b98f",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-26.jpg"
   }
 ]
