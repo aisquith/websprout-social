@@ -160,3 +160,5 @@ Account average: score 12.59 per 100 reached, reach 20.
 
 <!-- run note -->
 Dec 21 pick (explore): Monday speed angle, scroll layout in coral (differs from the previous beforeafter/sage), how-to hook since it is the least-tested. The library is used up, so this was a freshly generated image.
+
+<!-- 2026-12-26 run: 12-27 is a wildcard (new concept night-shift, navy). Wildcards keep scoring above average, so another is a sensible bet. Library is fully used, so standard days recycle or use fresh renders. -->

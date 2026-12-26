@@ -2433,5 +2433,35 @@
     "status": "scheduled",
     "bufferPostId": "6b2e16121444d0e1aa30b98f",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-26.jpg"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "House cleaner",
+    "category": "services",
+    "name": "Bright Lane Cleaning",
+    "city": "Columbus, OH",
+    "headline": "Your website works the night shift.",
+    "headlineStyle": "statement",
+    "angle": "always-open",
+    "format": "custom",
+    "palette": "navy",
+    "wildcard": true,
+    "concept": "night-shift",
+    "template": "templates/night-shift.html",
+    "captionHook": "Quick question: what is your website doing at 2 am?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#smallbusinessowner",
+      "#localbusiness",
+      "#cleaningbusiness",
+      "#freewebsite",
+      "#entrepreneur"
+    ],
+    "mode": "wildcard",
+    "status": "scheduled",
+    "bufferPostId": "6b2f68559150bd720a92ca8b",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-27.jpg"
   }
 ]
