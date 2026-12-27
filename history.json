@@ -2502,5 +2502,33 @@
     "status": "scheduled",
     "bufferPostId": "6b2f68559150bd720a92ca8b",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-27.jpg"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "Barber",
+    "category": "personal-care",
+    "name": "Harbor Street Barbers",
+    "city": "Portland, Maine",
+    "headline": "Barber website: under 10 seconds.",
+    "headlineStyle": "claim",
+    "angle": "speed",
+    "format": "devices",
+    "palette": "sun",
+    "wildcard": false,
+    "captionHook": "Open on Monday and still no website? Here's how fast it can be.",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#barbershop",
+      "#barber",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b30b9c26a8dfd2bf793ab4a",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-28.jpg"
   }
 ]
