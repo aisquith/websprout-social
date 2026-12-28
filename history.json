@@ -2569,5 +2569,33 @@
     "status": "scheduled",
     "bufferPostId": "6b30b9c26a8dfd2bf793ab4a",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-28.jpg"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "Florist",
+    "category": "retail",
+    "name": "Petal & Stem",
+    "city": "Asheville, North Carolina",
+    "headline": "No designer needed. Florist website in 10 seconds.",
+    "headlineStyle": "statement",
+    "angle": "no-designer",
+    "format": "scroll",
+    "palette": "forest",
+    "wildcard": false,
+    "captionHook": "Think you need a designer to get a website? You don't.",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#florist",
+      "#flowershop",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b320a89463a1e3678c2fe82",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-29.jpg"
   }
 ]
