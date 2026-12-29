@@ -2636,5 +2636,34 @@
     "status": "scheduled",
     "bufferPostId": "6b320a89463a1e3678c2fe82",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-29.jpg"
+  },
+  {
+    "date": "2026-12-30",
+    "type": "Plumber",
+    "category": "trades",
+    "name": "Rivera Plumbing",
+    "city": "Tulsa, Oklahoma",
+    "headline": "No website? Customers can't find you on their phone.",
+    "headlineStyle": "statement",
+    "angle": "mobile",
+    "format": "beforeafter",
+    "palette": "coral",
+    "wildcard": false,
+    "captionHook": "Search for your business on your phone. What do customers see?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#plumber",
+      "#plumbing",
+      "#tulsa",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner"
+    ],
+    "mode": "exploit",
+    "status": "scheduled",
+    "bufferPostId": "6b335cc37cf40506c882f516",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-30.jpg"
   }
 ]
