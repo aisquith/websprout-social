@@ -2704,5 +2704,36 @@
     "status": "scheduled",
     "bufferPostId": "6b335cc37cf40506c882f516",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-30.jpg"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "Bakery",
+    "category": "food",
+    "name": "Harbor Lane Bakery",
+    "city": "Portland, Maine",
+    "headline": "New year, new website. Start 2027 online.",
+    "headlineStyle": "statement",
+    "angle": "speed",
+    "format": "custom",
+    "palette": "navy",
+    "wildcard": true,
+    "concept": "new-year-countdown",
+    "template": "templates/new-year-countdown.html",
+    "captionHook": "It's almost midnight. What's one thing your business could start 2027 with?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#newyear",
+      "#newyear2027",
+      "#bakery",
+      "#localbusiness",
+      "#freewebsite",
+      "#smallbusinessowner"
+    ],
+    "mode": "wildcard",
+    "status": "scheduled",
+    "bufferPostId": "6b34ae5d83506ddadd22f2af",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-31.jpg"
   }
 ]
