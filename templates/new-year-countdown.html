@@ -1,0 +1,28 @@
+<!-- Wildcard concept: New Year's Eve countdown clock -->
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;overflow:hidden;font-family:-apple-system,"Segoe UI",Inter,Arial,sans-serif;background:{{BG}};color:{{INK}};position:relative}
+.glow{position:absolute;left:140px;top:120px;width:800px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(125,211,252,.28),transparent)}
+.bar{position:absolute;left:0;right:0;bottom:0;height:120px;background:#0c1529;z-index:2}
+.tag{position:absolute;left:64px;top:56px;display:flex;align-items:center;gap:10px;font-size:26px;font-weight:700}
+.tag i{width:40px;height:40px;border-radius:11px;background:{{ACCENT}};display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:22px}
+.st{position:absolute;font-size:40px;opacity:.9}
+.eve{position:absolute;top:150px;left:0;right:0;text-align:center;font-size:30px;letter-spacing:8px;font-weight:700;color:{{ACCENT}}}
+.clock{position:absolute;top:210px;left:0;right:0;text-align:center;font-size:250px;font-weight:900;letter-spacing:-8px;font-variant-numeric:tabular-nums;line-height:1}
+.clock small{display:block;font-size:40px;letter-spacing:6px;font-weight:600;color:{{SOFT}};margin-top:6px}
+h1{position:absolute;left:70px;right:70px;top:560px;text-align:center;font-size:74px;font-weight:850;letter-spacing:-2px;line-height:1.06}
+.sub{position:absolute;left:120px;right:120px;top:800px;text-align:center;font-size:34px;line-height:1.35;color:{{SOFT}}}
+.ph{position:absolute;left:50%;top:930px;width:300px;height:620px;margin-left:-150px;border-radius:46px;border:10px solid #111;overflow:hidden;background:#fff;box-shadow:0 -10px 60px rgba(0,0,0,.4)}
+.ph img{width:100%;display:block}
+.foot{position:absolute;left:64px;bottom:44px;font-size:28px;font-weight:800;z-index:3}.foot span{color:{{ACCENT}}}
+.foot2{position:absolute;right:64px;bottom:44px;font-size:26px;color:{{SOFT}};z-index:3}
+</style>
+<div class="glow"></div><div class="tag"><i>🌱</i>Websprout</div>
+<div class="st" style="left:130px;top:260px">✦</div><div class="st" style="right:140px;top:330px;font-size:56px">✦</div><div class="st" style="left:90px;top:520px;font-size:28px">✦</div><div class="st" style="right:100px;top:560px;font-size:30px">✦</div>
+<div class="eve">NEW YEAR'S EVE</div>
+<div class="clock">11:59<small>PM · ONE MINUTE LEFT</small></div>
+<h1>{{HEADLINE}}</h1>
+<div class="sub">{{SUB}}</div>
+<div class="ph"><img src="{{PHONE}}"></div>
+<div class="bar"></div><div class="foot">Make yours free at <span>websprout.app</span></div>
+<div class="foot2">Example site: {{NAME}}</div>
