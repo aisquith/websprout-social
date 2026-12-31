@@ -2774,5 +2774,34 @@
     "status": "scheduled",
     "bufferPostId": "6b34ae5d83506ddadd22f2af",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2026-12-31.jpg"
+  },
+  {
+    "date": "2027-01-01",
+    "type": "Mobile mechanic",
+    "category": "trades",
+    "name": "Redwood Mobile Mechanics",
+    "city": "Boise, Idaho",
+    "headline": "Mechanics: be found when the car won't start.",
+    "headlineStyle": "statement",
+    "angle": "trade-callout",
+    "format": "browser",
+    "palette": "sage",
+    "wildcard": false,
+    "captionHook": "Mobile mechanic? Your customers are stuck in a driveway, searching on their phone.",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#mobilemechanic",
+      "#autorepair",
+      "#boise",
+      "#localbusiness",
+      "#freewebsite",
+      "#tradesman"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b35ff0b1ce30ac4b7557bc7",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2027-01-01.jpg"
   }
 ]
