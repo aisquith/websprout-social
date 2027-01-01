@@ -2842,5 +2842,34 @@
     "status": "scheduled",
     "bufferPostId": "6b35ff0b1ce30ac4b7557bc7",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2027-01-01.jpg"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "Dog groomer",
+    "category": "Dog groomer",
+    "name": "Harbor Lane Dog Grooming",
+    "city": "Tucson, Arizona",
+    "headline": "No website? Your next customer went to someone else.",
+    "headlineStyle": "statement",
+    "angle": "before-after",
+    "format": "beforeafter",
+    "palette": "cream",
+    "wildcard": false,
+    "captionHook": "Searching for a local dog groomer and finding only a Facebook page?",
+    "hookStyle": "question",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#doggrooming",
+      "#petgrooming",
+      "#tucson",
+      "#localbusiness",
+      "#freewebsite",
+      "#beforeandafter"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b37514057624d7ef79b1f05",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2027-01-02.jpg"
   }
 ]
