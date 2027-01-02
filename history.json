@@ -2910,5 +2910,34 @@
     "status": "scheduled",
     "bufferPostId": "6b37514057624d7ef79b1f05",
     "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2027-01-02.jpg"
+  },
+  {
+    "date": "2027-01-03",
+    "type": "Massage therapist",
+    "category": "personal-care",
+    "name": "Lakeside Massage Therapy",
+    "city": "Madison, Wisconsin",
+    "headline": "Every missed call is a booking you never saw.",
+    "headlineStyle": "statement",
+    "angle": "leads",
+    "format": "phone",
+    "palette": "coral",
+    "wildcard": false,
+    "captionHook": "Every missed call is a booking you never saw.",
+    "hookStyle": "statement",
+    "hashtags": [
+      "#smallbusiness",
+      "#websitedesign",
+      "#massagetherapy",
+      "#massagetherapist",
+      "#madisonwi",
+      "#localbusiness",
+      "#freewebsite",
+      "#wellnessbusiness"
+    ],
+    "mode": "default",
+    "status": "scheduled",
+    "bufferPostId": "6b38a2bb392b2fb2d322450c",
+    "image": "https://raw.githubusercontent.com/aisquith/websprout-social/main/posts/2027-01-03.jpg"
   }
 ]
